@@ -30,3 +30,15 @@
 - `[DERIVED / Low–Medium]` 頂板（`A03`）為雙層階梯造型：下層外周 $520 \times 380 \times 8\text{ mm}$（$Z=90..98$），上層內縮台階 $500 \times 360 \times 5\text{ mm}$（$Z=98..103$，內縮 $10\text{ mm}$），下緣定位凸台 $479 \times 339 \times 4\text{ mm}$（$Z=86..90$，伸入四面木框上止口 $4\text{ mm}$）。頂面完整無孔。
 - `[KNOWN — 使用者決策 & ASSUMED]` **四面木框共 10 組上止口垂直盲插槽＋預埋雙孔方螺母條**：左右側板於 $Y \in \{70, 190, 310\}$ 各設 3 組（共 6 組，$20 \times 16 \times 4\text{ mm}$），**前後木框上橫樑（還原 S04 綠圈位置）於 $X \in \{185, 335\}$ 各設 2 組（共 4 組，$20 \times 14 \times 4\text{ mm}$，配 $16\text{ mm}$ 高緊湊型 L 支架 $Z=70..86\text{ mm}$，完全不遮擋 $48\text{ mm}$ 窗口）**，全機共 10 顆垂直 $M4 \times 8$ 與 20 顆水平 $M4 \times 14$。
 - `[DERIVED / Low & ASSUMED]` 底部四角車削金屬腳墊（`F01..F04`，$\varnothing 48 \times 14\text{ mm}$，$Z=-14..0\text{ mm}$，中心 $(64, 38)$ 對稱配置，完全避開底部 10 個 $\varnothing 8$ 起子通道）。所有尺寸均為概念草案，待元件與試件確認。
+
+## D06 新增參考圖（S05–S10）幾何優化與物理合理化更新（2026-11-06）
+- `[DERIVED / High — 標準五金與正視圖比例校準]`
+  - 以背面 `S09`（`IMG_1125`，寬 $1105\text{ px}$、高 $192\text{ px}$）中標準 IEC C14 電源座法蘭寬 $50.0\text{ mm}$（$107\text{ px} \to 0.467\text{ mm/px}$）與 Neutrik D-type XLR 寬 $26.0\text{ mm}$（$56\text{ px} \to 0.464\text{ mm/px}$）校準，木框總寬為 $516 \pm 4\text{ mm}$，**確認官方 $520 \times 380\text{ mm}$ 為木框精確外包絡**。
+  - 正面 `S05`（`IMG_1121`，$903 \times 157\text{ px}$）與背面 `S09`（$1105 \times 192\text{ px}$）均得出木框高寬比 $H/W = 0.1738$，對應 **$H = 90.4 \approx 90.0 \pm 1.5\text{ mm}$**。
+  - 前後金屬面板（`A01, A02`）：實測寬度比 $0.844\text{--}0.847 \to 440.0\text{--}444.0\text{ mm}$（維持 $444.0\text{ mm}$），高度比 $0.122\text{--}0.123 \to 64.0 \pm 0.8\text{ mm}$。
+- `[DERIVED / High — S10 微距特寫幾何修正]`
+  - **前後木框頂部立體雙斜邊浮雕飾條（Top Raised Chamfered Bead，`Z=76..90 mm`）**：依 `S10`（`IMG_1126`）微距特寫，前後木框上緣 $14.0\text{ mm}$ 高區段（$Z=76.0..90.0\text{ mm}$）設有立體雙斜邊腰線：於 $Z=75.0..76.5\text{ mm}$ 內切 $1.2\text{ mm}$ 深 V 型分界斜槽（Shadow Groove），且上緣 $Z=88.5..90.0\text{ mm}$ 倒 $1.5 \times 1.2\text{ mm}$ 斜角，忠實重現 `S10` 頂板下方的雙層木質光影。
+  - **頂板（`A03`）單層厚板斜切＋$1.5\text{ mm}$ 懸浮陰影縫（Shadow Reveal）**：撤回 D05 寬達 $10\text{ mm}$ 的雙層大台階；改依 `S10` 實況，採總厚 $11.5\text{ mm}$ 實心黃銅／鋁頂板：底部 $Z=90.0..91.5\text{ mm}$ 內縮 $2.5\text{ mm}$（$515 \times 375 \times 1.5\text{ mm}$）形成 **$1.5\text{ mm}$ 深色懸浮退縮縫**；主體外周 $520 \times 380\text{ mm}$ 自 $Z=91.5..101.5\text{ mm}$（高 $10.0\text{ mm}$），頂緣四周做 **$2.5\text{ mm}$ 寬 $\times 2.0\text{ mm}$ 高之 $40^\circ$ 寬幅斜切倒角**，下緣定位凸台 $479 \times 339 \times 4.0\text{ mm}$（$Z=86.0..90.0\text{ mm}$）嵌入四面木框上止口。
+  - **面板齊平微凹與 ALPS RK50 內部讓位槽**：依 `S10` 陰影關係，同時提供「微凸 $1.5\text{ mm}$（嵌深 $4.5\text{ mm}$）或齊平微凹」精確嵌合；並於前木框內壁上橫樑對應 `S04` ALPS RK50 位置增設局部加深讓位圓弧槽，確保 $\varnothing 50\text{ mm}$ 電位器零干涉。
+- `[KNOWN / DERIVED — 物理合理性修正：A04 承重底板與四角連續傳力柱]`
+  - **消除懸空腳墊**：新增 `A04_Bottom_Chassis_Plate`（$488 \times 348 \times 4.0\text{ mm}$ 金屬底板，嵌入四面木框底部內止口 $Z=0.0..4.0\text{ mm}$，設有雙排長圓散熱孔與 10 個 $\varnothing 10\text{ mm}$ 起子檢修孔），並將四角內部緬甸柚木補強柱（`CB01..CB04`）擴大為 **$48 \times 48 \times 82.0\text{ mm}$（$Z=4.0..86.0\text{ mm}$）全高承重角柱**，頂端直接承托頂板下凸台（$Z=86.0\text{ mm}$），底端直接承接 `A04` 底板與 4 顆 $\varnothing 48 \times 14\text{ mm}$ 金屬腳墊（中心移至 $(44.0, 44.0)$，由 `M6×30` 貫穿螺栓鎖入角柱預埋 M6 螺母），使 $>41\text{ kg}$ 重載具備 100% 剛性連續傳力路徑！

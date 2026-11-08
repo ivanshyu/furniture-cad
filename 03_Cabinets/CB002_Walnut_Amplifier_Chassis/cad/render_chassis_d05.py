@@ -202,11 +202,12 @@ for p in json.loads((OUT / 'mesh_scene.json').read_text()):
     else:
         obj.data.materials.append(steel)
 
-    mod = obj.modifiers.new('EdgeBevel', 'BEVEL')
-    mod.width = 0.00035
-    mod.segments = 2
-    mod.limit_method = 'ANGLE'
-    mod.angle_limit = 0.45
+    if nm != 'A04_Bottom_Plate':
+        mod = obj.modifiers.new('EdgeBevel', 'BEVEL')
+        mod.width = 0.00035
+        mod.segments = 2
+        mod.limit_method = 'ANGLE'
+        mod.angle_limit = 0.45
     obj['ExplodedOffset_mm'] = p['offset']
     objects.append(obj)
 
@@ -267,7 +268,9 @@ bpy.ops.render.render(write_still=True)
 for o in objects:
     o.location = (0.0, 0.0, 0.0)
 
-# 3. Underside Fixings & 10-Point All-Wall Embedded Square Nut View
+# 3. Underside Fixings & 10-Point All-Wall Embedded Square Nut View (hide A04_Bottom_Plate to expose internal L-brackets & corner columns)
+for o in objects:
+    o.hide_render = (o.name == 'A04_Bottom_Plate')
 floor_obj.hide_render = True
 for lo in light_objs:
     lo.hide_render = True

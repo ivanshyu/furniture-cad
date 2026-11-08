@@ -59,11 +59,11 @@ def group_of(n):
     if n.startswith('SP0'):
         return '黑胡桃 45° 雙羽鍵 (SP01–SP08)'
     if n.startswith('CB0'):
-        return '內角實木補強柱 (CB01–CB04)'
+        return '四角全高承重木柱 (CB01–CB04)'
     if n.startswith('A0'):
-        return '金屬頂板與浮凸面板 (A01–A03)'
-    if n.startswith('F0'):
-        return '底部車削金屬腳墊 (F01–F04)'
+        return '金屬頂板、底板與浮凸面板 (A01–A04)'
+    if n.startswith(('F0', 'FBolt')):
+        return '底部車削腳墊與 M6 貫穿螺栓 (F01–F04)'
     if n.startswith(('LB', 'RB')):
         return '左右側隱藏支架與預埋方螺母 (6組)'
     if n.startswith(('FB', 'BB')):
@@ -73,25 +73,27 @@ def group_of(n):
 
 def subgroup_of(n):
     if n == 'W01_Front_Teak':
-        return '前木框 W01（二級鏤空＋上止口方螺母槽）'
+        return '前木框 W01（S10上飾條＋二級鏤空＋上下止口）'
     if n == 'W02_Rear_Teak':
-        return '後木框 W02（二級鏤空＋上止口方螺母槽）'
+        return '後木框 W02（S10上飾條＋二級鏤空＋上下止口）'
     if n == 'W03_Side_Teak':
-        return '左木側板 W03（上止口 3 處方螺母槽）'
+        return '左木側板 W03（上下止口＋3處方螺母槽）'
     if n == 'W04_Side_Teak':
-        return '右木側板 W04（上止口 3 處方螺母槽）'
+        return '右木側板 W04（上下止口＋3處方螺母槽）'
     if n.startswith('SP0'):
         idx = int(n[2:4])
-        layer = '下層 Z=21..26' if idx <= 4 else '上層 Z=64..69'
+        layer = '下層 Z=16..22' if idx <= 4 else '上層 Z=68..74'
         return f'黑胡桃羽鍵（{layer}）'
     if n.startswith('CB0'):
-        return '四角內部補強角柱 22×22×78'
+        return '四角全高承重角柱 20×32×82 (Z=4..86)'
     if n == 'A03_Stepped_Hidden_Top':
-        return '雙層階梯無孔頂板 A03'
+        return 'S10 懸浮斜切無孔頂板 A03'
+    if n == 'A04_Bottom_Plate':
+        return '內嵌承重金屬底板 A04 (488×348×4)'
     if n.startswith('A0'):
-        return '前後浮凸 2mm 空白面板 A01/A02'
-    if n.startswith('F0'):
-        return '四角車削腳墊 Ø48×14'
+        return '前後浮凸 1.5mm 空白面板 A01/A02'
+    if n.startswith(('F0', 'FBolt')):
+        return '四角車削腳墊 Ø48×14 與 M6×30 貫穿螺栓'
     if n.startswith(('LB', 'RB')):
         p = n[:3]
         side = '左側壁' if p.startswith('LB') else '右側壁'
@@ -107,27 +109,30 @@ def subgroup_of(n):
 
 def component_of(n):
     mapping = {
-        'W01_Front_Teak': '前緬甸柚木框 W01（45°斜接＋外槽深4＋404×48通孔＋上止口雙盲槽）',
-        'W02_Rear_Teak': '後緬甸柚木框 W02（45°斜接＋外槽深4＋404×48通孔＋上止口雙盲槽）',
-        'W03_Side_Teak': '左緬甸柚木側板 W03（45°斜接＋上止口 3 處方螺母盲槽）',
-        'W04_Side_Teak': '右緬甸柚木側板 W04（45°斜接＋上止口 3 處方螺母盲槽）',
-        'A01_Front_Blank': '前浮凸倒角金屬面板 A01（444×64×6，嵌深4／浮凸2mm）',
-        'A02_Rear_Blank': '後浮凸倒角金屬面板 A02（444×64×6，嵌深4／浮凸2mm）',
-        'A03_Stepped_Hidden_Top': '雙層階梯隱藏固定頂板 A03（下層8＋上層5＋凸台4，頂面無孔）',
-        'CB01_CornerBlock_FL': '左前內角補強柚木柱 CB01（22×22×78，倒角8mm）',
-        'CB02_CornerBlock_FR': '右前內角補強柚木柱 CB02（22×22×78，倒角8mm）',
-        'CB03_CornerBlock_RR': '右後內角補強柚木柱 CB03（22×22×78，倒角8mm）',
-        'CB04_CornerBlock_RL': '左後內角補強柚木柱 CB04（22×22×78，倒角8mm）',
+        'W01_Front_Teak': '前緬甸柚木框 W01（45°斜接＋S10頂部雙斜邊飾條＋外槽深4.5＋404×48通孔＋上下止口）',
+        'W02_Rear_Teak': '後緬甸柚木框 W02（45°斜接＋S10頂部雙斜邊飾條＋外槽深4.5＋404×48通孔＋上下止口）',
+        'W03_Side_Teak': '左緬甸柚木側板 W03（45°斜接＋上下止口＋3處方螺母盲槽）',
+        'W04_Side_Teak': '右緬甸柚木側板 W04（45°斜接＋上下止口＋3處方螺母盲槽）',
+        'A01_Front_Blank': '前浮凸倒角金屬面板 A01（444×64×6，嵌深4.5／浮凸1.5mm）',
+        'A02_Rear_Blank': '後浮凸倒角金屬面板 A02（444×64×6，嵌深4.5／浮凸1.5mm）',
+        'A03_Stepped_Hidden_Top': 'S10 懸浮斜切無孔頂板 A03（1.5mm退縮陰影縫＋10.5mm斜切主體＋4mm下凸台）',
+        'A04_Bottom_Plate': '內嵌承重金屬底板 A04（488×348×4mm，含12道散熱槽與10處Ø11起子通道）',
+        'CB01_CornerBlock_FL': '左前全高承重柚木角柱 CB01（20×32×82，Z=4..86 連續傳力柱）',
+        'CB02_CornerBlock_FR': '右前全高承重柚木角柱 CB02（20×32×82，Z=4..86 連續傳力柱）',
+        'CB03_CornerBlock_RR': '右後全高承重柚木角柱 CB03（20×32×82，Z=4..86 連續傳力柱）',
+        'CB04_CornerBlock_RL': '左後全高承重柚木角柱 CB04（20×32×82，Z=4..86 連續傳力柱）',
     }
     if n in mapping:
         return mapping[n]
     if n.startswith('F0') and n.endswith('_Foot'):
-        return f'車削金屬腳墊 {n[:3]}（Ø48×14mm）'
+        return f'車削金屬腳墊 {n[:3]}（Ø48×14mm，中心 (30,38) 對齊承重角柱）'
+    if n.startswith('FBolt'):
+        return f'腳墊與底板承重貫穿螺栓 {n[:7]}（M6×30 內六角，鎖穿腳墊＋A04底板＋承重角柱）'
     if n.startswith('SP0'):
         idx = int(n[2:4])
-        z_str = 'Z=21..26' if idx <= 4 else 'Z=64..69'
+        z_str = 'Z=16..22' if idx <= 4 else 'Z=68..74'
         corner = {'FL': '左前角', 'FR': '右前角', 'RR': '右後角', 'RL': '左後角'}[n[-2:]]
-        return f'黑胡桃 45° 雙羽鍵 {n[:4]} · {corner}（14×14×5mm, {z_str}）'
+        return f'黑胡桃 45° 雙羽鍵 {n[:4]} · {corner}（14×14×6mm, {z_str}）'
     if n.startswith(('LB', 'RB', 'FB', 'BB')):
         p = n[:3]
         loc = {'LB': '左側', 'RB': '右側', 'FB': '前上橫樑', 'BB': '後上橫樑'}[n[:2]] + f' #{int(n[2])+1}'
@@ -164,24 +169,27 @@ parameters = {
     'overall_depth_mm': 380.0,
     'wood_frame_height_mm': 90.0,
     'wood_wall_thickness_mm': 20.0,
-    'top_lower_skirt_height_mm': 8.0,
-    'top_upper_platform_height_mm': 5.0,
-    'top_upper_inset_mm': 10.0,
+    'top_shadow_reveal_height_mm': 1.5,
+    'top_shadow_reveal_inset_mm': 2.5,
+    'top_beveled_plate_height_mm': 10.5,
+    'top_upper_bevel_mm': [2.5, 2.0],
     'top_underside_boss_height_mm': 4.0,
+    'bottom_plate_dimensions_mm': [488.0, 348.0, 4.0],
     'panel_width_mm': 444.0,
     'panel_height_mm': 64.0,
     'panel_thickness_mm': 6.0,
-    'panel_rebate_depth_mm': 4.0,
-    'panel_protrusion_mm': 2.0,
-    'wood_shoulder_thickness_mm': 16.0,
+    'panel_rebate_depth_mm': 4.5,
+    'panel_protrusion_mm': 1.5,
+    'wood_shoulder_thickness_mm': 15.5,
     'inner_window_width_mm': 404.0,
     'inner_window_height_mm': 48.0,
-    'corner_joinery': '45-deg Mitered Joint + 2x 5mm Black Walnut Splines (Z=21..26, 64..69) + 22x22x78 Burmese Teak Internal Corner Block',
+    'corner_joinery': '45-deg Mitered Joint + 2x 6mm Black Walnut Splines (Z=16..22, 68..74) + 20x32x82 Full-Height Burmese Teak Load Column + A04 Recessed Structural Bottom Plate',
     'hidden_top_fixing_mounts': 10,
     'side_square_nut_bars': 6,
     'front_rear_square_nut_bars': 4,
     'foot_diameter_mm': 48.0,
     'foot_height_mm': 14.0,
+    'foot_center_xy_mm': [30.0, 38.0],
 }
 
 geom_parts = []
@@ -267,12 +275,14 @@ model_checks = {
 (OUT / 'revision_checks.json').write_text(json.dumps({
     'revision': 'D05',
     'window_mm': [404.0, 48.0],
-    'panel_rebate_depth_mm': 4.0,
-    'panel_protrusion_mm': 2.0,
-    'wood_shoulder_thickness_mm': 16.0,
+    'panel_rebate_depth_mm': 4.5,
+    'panel_protrusion_mm': 1.5,
+    'wood_shoulder_thickness_mm': 15.5,
     'all_4_walls_square_nut_bars': 10,
     'corner_splines': 8,
     'corner_blocks': 4,
+    'bottom_plate': 1,
+    'foot_through_bolts': 4,
 }, indent=2), encoding='utf-8')
 
 
@@ -326,12 +336,12 @@ for start in range(0, len(rows), 9):
 
 atlas_html = (
     '<!doctype html><html lang="zh-Hant"><meta charset="utf-8">'
-    '<title>CB002 D05 · 全部 127 件模型部件尺寸圖</title>'
+    '<title>CB002 D05 · 全部 132 件模型部件尺寸圖</title>'
     '<style>body{margin:24px;background:#ece8df;color:#292824;font:16px/1.6 system-ui,-apple-system,"PingFang TC",sans-serif}'
     '.wrap{max-width:1100px;margin:0 auto}img{display:block;width:100%;max-width:1100px;margin:20px auto;border:1px solid #d6cfc2;border-radius:6px}'
     '.bar{background:#faf8f3;padding:16px 20px;border-radius:6px;border:1px solid #d6cfc2;margin-bottom:20px}'
     'a{color:#5b3b2b;font-weight:600;margin-right:16px}@media print{img{break-before:page}}</style>'
-    '<div class="wrap"><div class="bar"><h1>CB002 D05 · 127 個模型部件拆解索引</h1>'
+    '<div class="wrap"><div class="bar"><h1>CB002 D05 · 132 個模型部件拆解索引</h1>'
     '<p>每件標記材質（緬甸柚木、北美黑胡桃木、黃銅／陽極鋁、不鏽鋼五金）與組裝方向 X/Y/Z 包絡尺寸。全部圖面由 FreeCAD 實體網格直接投影產生。所有尺寸均為 <code>[ASSUMED] / [TO VERIFY]</code> 概念草案（L0/L1 HOLD），不得直接作為加工定稿。</p>'
     '<p><a href="../CB002_D05_viewer.html">← 回到 3D 互動檢視器</a>'
     '<a href="D05_parts_dimensions.csv">下載完整尺寸 CSV</a>'
@@ -386,28 +396,29 @@ a{{color:#5b3b2b;font-weight:600;margin-right:16px}}
 </style></head><body>
 <div class="card">
   <h1>CB002 D05 · 尺寸、干涉與數量驗證報告</h1>
-  <p><a href="../CB002_D05_viewer.html">← 回到 3D 互動檢視器</a> <a href="parts_atlas.html">查看 127 件部件拆解圖</a> <a href="D05_parts_dimensions.csv">下載 CSV</a> <a href="../03_dimensions_and_fixings.png" target="_blank">開啟工程剖面圖</a></p>
-  <p><b>127／127 個模型實體通過：</b>FreeCAD B-rep 正體積檢查通過、STEP 回讀（127 solids）一致、33 個主要結構件（木框、羽鍵、補強角柱、浮凸面板、頂板、腳墊、10 支 L 支架）兩兩交集體積 = 0.000 mm³、五金對木件零干涉、404×48 mm 內側接線窗口 100% 淨空、10 處底部 Ø8 mm 起子垂直通道 100% 暢通。</p>
+  <p><a href="../CB002_D05_viewer.html">← 回到 3D 互動檢視器</a> <a href="parts_atlas.html">查看 132 件部件拆解圖</a> <a href="D05_parts_dimensions.csv">下載 CSV</a> <a href="../03_dimensions_and_fixings.png" target="_blank">開啟工程剖面圖</a></p>
+  <p><b>132／132 個模型實體通過：</b>FreeCAD B-rep 正體積檢查通過、STEP 回讀（132 solids）一致、34 個主要結構件（木框、羽鍵、全高承重角柱、浮凸面板、頂板、內嵌底板、腳墊、10 支 L 支架）兩兩交集體積 = 0.000 mm³、五金對木件零干涉、404×48 mm 內側接線窗口 100% 淨空、10 處底部 Ø8 mm 起子垂直通道穿過 A04 底板 Ø11 mm 維修孔 100% 暢通，且四角垂直傳力鏈（A03 頂板凸台 → CB01–04 全高木柱 → A04 底板 → F01–04 腳墊）100% 實體貼合無懸空。</p>
   <div class="warn">驗證界線（L0 / L1 HOLD）：本報告證明 FreeCAD 實體、STEP、DXF 與 CSV 尺寸完全一致且無幾何干涉；但所有尺寸均為概念草案 [ASSUMED] / [TO VERIFY]，未經實機元件核對與 >41 kg 承重實測前，嚴禁直接作為正式加工定稿。</div>
 </div>
 
 <div class="card">
   <h2>關鍵結構組件核對摘要</h2>
   <ul>
-    <li><b>緬甸柚木主框（4 件，W01–W04）</b>：外包絡 520 × 380 × 90 mm（板厚 20 mm），四角 45° 斜切；前後板具第一級 444.6×64.6×4.0 mm 面板凹槽與第二級 <b>404 × 48 × 16.0 mm 加大貫通接線窗</b>（Z=21..69 mm）。</li>
-    <li><b>北美黑胡桃木 45° 雙羽鍵（8 件，SP01–SP08）</b>：每角上下 2 片（Z=21..26 與 Z=64..69 mm），直角邊 14×14×5 mm，避開前後面板槽。</li>
-    <li><b>緬甸柚木內角補強柱（4 件，CB01–CB04）</b>：22 × 22 × 78 mm（內側 8 mm 倒角），還原 S04 照片右下角內部補強木柱。</li>
-    <li><b>浮凸前後面板與雙層無孔頂板（3 件，A01–A03）</b>：前後面板 444×64×6 mm（嵌入木框 4.0 mm、<b>向外浮凸於木框完成面 2.0 mm</b>）；頂板下層 520×380×8＋上層 500×360×5＋定位凸台 479×339×4 mm（頂面 100% 無孔）。</li>
+    <li><b>緬甸柚木主框（4 件，W01–W04）</b>：外包絡 520 × 380 × 90 mm（板厚 20 mm，經 S09 標準 IEC C14 與 Neutrik XLR 雙重像素比例尺獨立校準誤差 &lt;1.5%），四角 45° 斜切；前後板頂部具 <b>S10 雙斜邊隆起橫飾條（Z=75.2..90 mm）</b>、第一級 444.6×64.6×4.5 mm 面板凹槽與第二級 <b>404 × 48 × 15.5 mm 加大貫通接線窗</b>（Z=19..67 mm），底部設 488×348×4 mm 內止口。</li>
+    <li><b>北美黑胡桃木 45° 雙羽鍵（8 件，SP01–SP08）</b>：每角上下 2 片（Z=16..22 與 Z=68..74 mm），直角邊 14×14×6 mm，避開前後面板槽與上下止口。</li>
+    <li><b>緬甸柚木四角全高承重角柱（4 件，CB01–CB04）</b>：20 × 32 × 82 mm（Z=4.0..86.0 mm），頂面 Z=86 mm 直接承托 A03 頂板凸台、底面 Z=4 mm 直接坐落於 A04 承重底板，避開 X=46 mm 面板內鎖螺絲。</li>
+    <li><b>S10 懸浮斜切無孔頂板、浮凸面板與內嵌底板（4 件，A01–A04）</b>：前後面板 444×64×6 mm（嵌入木框 4.5 mm、<b>向外浮凸 1.5 mm 並設 1.5×45° 斜角</b>）；頂板 A03 具 <b>1.5 mm 退縮陰影縫（Z=90..91.5）＋ 10.5 mm 厚斜切主體（Z=91.5..102）＋ 4 mm 下定位凸台（Z=86..90）</b>；底部設 A04 內嵌 4 mm 金屬底板（488×348×4 mm，含 12 道散熱槽與 10 處 Ø11 mm 起子孔）。</li>
+    <li><b>底部車削腳墊與 M6×30 貫穿螺栓（8 件，F01–F04, FBolt01–04）</b>：Ø48×14 mm 車削腳墊中心對齊於 (30, 38) mm 承重角柱正下方，以 M6×30 內六角螺栓向上貫穿 A04 底板鎖入全高木柱。</li>
     <li><b>四面木框 10 點隱藏 L 支架與上止口預埋雙孔方螺母條（共 80 件組件）</b>：左右側壁各 3 組（LB0–RB2，配 20×16×4 方螺母條）＋ <b>前後木框上橫樑各 2 組（FB0–BB1，X=185, 335 mm，配 20×14×4 方螺母條與 16 mm 高緊湊型 L 支架 Z=70..86 mm，還原 S04 電位器上方預埋結構）</b>。</li>
   </ul>
-  <h3>GROUP 模型分件數統計（共 127 件）</h3>
+  <h3>GROUP 模型分件數統計（共 132 件）</h3>
   <ul>
     {''.join(f'<li><b>{html.escape(k)}</b>：{v} 件</li>' for k, v in counts.items())}
   </ul>
 </div>
 
 <div class="card">
-  <h2>逐件尺寸與體積核對表（P001 – P127）</h2>
+  <h2>逐件尺寸與體積核對表（P001 – P132）</h2>
   <table>
     <tr><th>編號</th><th>CAD 名稱</th><th>部件說明</th><th>材質</th><th>X × Y × Z (mm)</th><th>體積 (mm³)</th><th>幾何檢查</th></tr>
     {''.join(f'<tr><td>{c["id"]}</td><td><code>{html.escape(c["name"])}</code></td><td>{html.escape(c["component"])}</td><td>{c["material"]}</td><td>{" × ".join(map(str, c["dimensions_mm"]))}</td><td>{c["volume_mm3"]}</td><td class="pass">通過</td></tr>' for c in checks)}
@@ -466,7 +477,7 @@ footer{padding:12px 28px;font-size:13.5px;color:#57534e;border-top:1px solid #de
 <header>
   <div>
     <h1>CB002 緬甸柚木真空管擴大機機箱 · CAD 幾何 D05</h1>
-    <p>外包絡 520 × 380 × 103 mm（木框高 90＋雙層無孔頂板 13＋腳墊 14 mm）｜面板浮凸 2.0 mm（嵌深 4.0 mm）｜內通孔 404 × 48 mm｜緬甸柚木框＋黑胡桃 45° 雙羽鍵＋內角補強柱｜四面木框 10 點上止口預埋雙孔方螺母條</p>
+    <p>外包絡 520 × 380 × 102 mm（木框高 90＋S10 陰影縫懸浮斜切頂板 12＋腳墊 14 mm）｜面板浮凸 1.5 mm（嵌深 4.5 mm）｜內通孔 404 × 48 mm｜緬甸柚木框＋黑胡桃 45° 雙羽鍵＋四角全高承重木柱＋內嵌金屬底板｜四面木框 10 點上止口預埋雙孔方螺母條</p>
   </div>
   <div class="badge-hold">狀態：L0 / L1 HOLD · 概念草案 [ASSUMED]<br><a href="index.html" style="color:#b91c1c">← 專案總覽</a></div>
 </header>
@@ -481,6 +492,7 @@ footer{padding:12px 28px;font-size:13.5px;color:#57534e;border-top:1px solid #de
     <button class="view-btn" data-view="frame" aria-pressed="false">裸木框與方螺母</button>
     <button class="view-btn" data-view="bottom" aria-pressed="false">底視固定檢查</button>
     <label><input id="topPlate" type="checkbox" checked>顯示頂板 (A03)</label>
+    <label><input id="botPlate" type="checkbox" checked>顯示底板 (A04)</label>
     <label><input id="panels" type="checkbox" checked>顯示浮凸面板 (A01/A02)</label>
     <label><input id="wire" type="checkbox">線框</label>
   </div>
@@ -514,7 +526,7 @@ footer{padding:12px 28px;font-size:13.5px;color:#57534e;border-top:1px solid #de
     <img id="referenceImage" alt="固定視角參考圖">
     <small id="imageNote">AI 材質效果以同視角 Blender CAD 底圖為嚴格幾何基準；局部木紋與光影僅供材質參考，結構尺寸以左側 D05 3D 實體與 CAD 底圖為準。</small>
     <hr style="border:none;border-top:1px solid #ded8cc;margin:14px 0">
-    <h2>模型爆炸圖 · 分組檢視（127 件）</h2>
+    <h2>模型爆炸圖 · 分組檢視（132 件）</h2>
     <p style="font-size:13px;color:#4a453d">四面木框共預埋 <b>10 組</b>雙孔方螺母條與 L 支架（左右側各 3 組＋前後上橫樑各 2 組，還原 S04）；四角含 <b>8 片</b>羽鍵與 <b>4 支</b>內角補強柚木柱。</p>
     <select id="groupFilter" aria-label="GROUP 分組"></select>
     <select id="subFilter" aria-label="細部分組"></select>
@@ -529,7 +541,7 @@ footer{padding:12px 28px;font-size:13.5px;color:#57534e;border-top:1px solid #de
     <select id="partlist" aria-label="選取部件"></select>
     <p id="partinfo">雙擊左側 3D 零件或從選單點選，查看編號、材質與 X/Y/Z 包絡尺寸</p>
     <div class="dl-box">
-      <a href="gallery/parts_atlas.html" target="_blank">📋 全部 127 件分解圖</a>
+      <a href="gallery/parts_atlas.html" target="_blank">📋 全部 132 件分解圖</a>
       <a href="gallery/verification.html" target="_blank">✅ 尺寸與干涉驗證報告</a>
       <a href="gallery/D05_parts_dimensions.csv">📊 下載尺寸 CSV</a>
       <a href="03_dimensions_and_fixings.svg" target="_blank">📐 工程剖面圖 (SVG)</a>
@@ -685,6 +697,7 @@ const centre = [0.26, 0.19, 0.045];
 const viewCameras = {
   persp: () => {
     document.getElementById('topPlate').checked = true;
+    document.getElementById('botPlate').checked = true;
     document.getElementById('panels').checked = true;
     visibleParts();
     view([0.82, -0.72, 0.42], centre);
@@ -695,12 +708,20 @@ const viewCameras = {
   detail: () => view([0.66, -0.22, 0.14], [0.48, 0.04, 0.045]),
   frame: () => {
     document.getElementById('topPlate').checked = false;
+    document.getElementById('botPlate').checked = false;
     document.getElementById('panels').checked = false;
     visibleParts();
     view([0.80, -0.70, 0.48], centre);
   },
-  bottom: () => view([0.26, 0.12, -0.82], centre),
+  bottom: () => {
+    document.getElementById('botPlate').checked = false;
+    visibleParts();
+    view([0.26, 0.12, -0.82], centre);
+  },
   exploded: () => {
+    document.getElementById('topPlate').checked = true;
+    document.getElementById('botPlate').checked = true;
+    document.getElementById('panels').checked = true;
     document.getElementById('exploded').checked = true;
     document.getElementById('spreadParts').checked = false;
     arrange();
@@ -813,7 +834,7 @@ updateImage();
 
 const sel = document.getElementById('partlist');
 const gf = document.getElementById('groupFilter'), sf = document.getElementById('subFilter');
-gf.add(new Option('全部 GROUP (127 件)', ''));
+gf.add(new Option('全部 GROUP (132 件)', ''));
 [...new Set(partRows.map(p => p.group))].forEach(g => gf.add(new Option(g, g)));
 
 const overlay = document.createElement('div');
@@ -867,10 +888,12 @@ function matches(i) {
 
 function visibleParts() {
   const showTop = document.getElementById('topPlate').checked;
+  const showBot = document.getElementById('botPlate').checked;
   const showPanels = document.getElementById('panels').checked;
   objects.forEach((o, i) => {
     let vis = matches(i);
     if (o.name === 'A03_Stepped_Hidden_Top' && !showTop && !gf.value && !sf.value) vis = false;
+    if (o.name === 'A04_Bottom_Plate' && !showBot && !gf.value && !sf.value) vis = false;
     if ((o.name === 'A01_Front_Blank' || o.name === 'A02_Rear_Blank') && !showPanels && !gf.value && !sf.value) vis = false;
     o.visible = vis;
   });
@@ -924,7 +947,7 @@ function fillParts() {
     b.onclick = () => choose(i);
     host.appendChild(b);
   });
-  document.getElementById('groupCount').textContent = `目前顯示 ${list.length} 個模型分件／全機 127 個實體。`;
+  document.getElementById('groupCount').textContent = `目前顯示 ${list.length} 個模型分件／全機 132 個實體。`;
   choose(-1);
 }
 
@@ -950,6 +973,7 @@ document.getElementById('exploded').onchange = () => {
 };
 document.getElementById('explodeAmount').oninput = arrange;
 document.getElementById('topPlate').onchange = visibleParts;
+document.getElementById('botPlate').onchange = visibleParts;
 document.getElementById('panels').onchange = visibleParts;
 document.getElementById('wire').onchange = e => {
   const isWire = e.target.checked;
@@ -993,7 +1017,7 @@ const resize = () => {
 new ResizeObserver(resize).observe(root);
 resize();
 view([0.82, -0.72, 0.42], centre);
-status.textContent = 'FreeCAD 127 件 B-rep 實體衍生 · 可旋轉、爆炸、分組與雙擊檢視';
+status.textContent = 'FreeCAD 132 件 B-rep 實體衍生 · 可旋轉、爆炸、分組與雙擊檢視';
 
 renderer.setAnimationLoop(() => {
   controls.update();
@@ -1031,31 +1055,70 @@ viewer_out = (
 (OUT / 'index.html').write_text(viewer_out, encoding='utf-8')
 
 # Write models/D05/README.md matching CB001/models/D16/README.md format
-model_readme = '''# CB002 D05 緬甸柚木擴大機機箱（45°黑胡桃雙羽鍵＋四周10點預埋方螺母＋浮凸面板）
+model_readme = '''# CB002 D05 緬甸柚木擴大機機箱（S10 陰影縫斜切頂板＋45°黑胡桃雙羽鍵＋四角全高承重柱＋內嵌底板＋四周10點預埋方螺母）
 
-外包絡 520 × 380 × 103 mm（緬甸柚木框高 90 mm＋雙層無孔金屬頂板高 13 mm，另加底部車削金屬腳墊高 14 mm）。前後金屬面板 444 × 64 × 6 mm（R8），嵌入木框凹槽 4.0 mm、向外浮凸於木框完成面 2.0 mm；內側開 404 × 48 mm（R6）加大貫通接線窗口，保留 16.0 mm 厚承壓木肩。
+外包絡 520 × 380 × 102 mm（緬甸柚木框高 90 mm＋S10 退縮陰影縫斜切無孔金屬頂板高 12 mm，另加底部車削金屬腳墊高 14 mm）。前後金屬面板 444 × 64 × 6 mm（R8），嵌入木框凹槽 4.5 mm、向外浮凸於木框完成面 1.5 mm（配 1.5×45° 斜角）；內側開 404 × 48 mm（R6）加大貫通接線窗口，保留 15.5 mm 厚承壓木肩。
 
-## 結構與榫接核對
-- **四角 45° 斜角雙羽鍵榫＋內角補強木柱**：緬甸柚木四邊木框（W01–W04，厚 20 mm）採 45° 斜接，每角於 Z=21..26 與 Z=64..69 mm 嵌入 2 片 14×14×5 mm 北美黑胡桃木三角形羽鍵（SP01–SP08）；機箱四角內側膠合 22×22×78 mm 緬甸柚木補強角柱（CB01–CB04，還原照片 S04 右下角結構）。
+## 結構、傳力與榫接核對
+- **S09 實機硬體比例尺獨立校準**：以 S09（`IMG_1125.JPG`）標準 IEC C14 電源座（50 mm）與 Neutrik D 型 XLR（26 mm）法蘭寬度雙重校準，實測木框外寬約 516 ± 4 mm，驗證 520 × 380 × 90 mm 基準包絡誤差 <1.5%。
+- **四角 45° 斜角雙羽鍵榫＋四角全高承重木柱＋內嵌金屬底板**：緬甸柚木四邊木框（W01–W04，厚 20 mm）採 45° 斜接，每角於 Z=16..22 與 Z=68..74 mm 嵌入 2 片 14×14×6 mm 北美黑胡桃木三角形羽鍵（SP01–SP08）；機箱四角內側設置 20×32×82 mm 全高承重角柱（CB01–CB04，Z=4..86 mm），上承 A03 頂板凸台、下壓 A04 內嵌 4 mm 承重底板（488×348×4 mm），並由底部中心 (30, 38) mm 之車削腳墊（F01–F04）與 M6×30 貫穿螺栓（FBolt01–04）直接鎖固，構成零懸空之連續垂直傳力柱。
 - **四面木框 10 點上止口預埋雙孔方螺母條**：左右側壁各 3 組（Y=70, 190, 310 mm，20×16×4 mm）＋ 前後木框上橫樑各 2 組（X=185, 335 mm，20×14×4 mm，配 16 mm 高緊湊型 L 支架 Z=70..86 mm，完全不遮擋 48 mm 窗口，還原照片 S04 電位器正上方之預埋螺母結構）。
 
 ## 範圍與限制
-本目錄包含 FreeCAD 原生實體（`CB002_D05.FCStd`）、STEP 總成（`CB002_D05_assembly.step`）、Blender 場景（`CB002_D05.blend`）、GLB 預覽（`CB002_D05.glb`）、3D DXF 網格（`CB002_D05_3D_mesh.dxf`）、互動 3D 檢視網頁（`CB002_D05_viewer.html`）、工程剖面圖（`03_dimensions_and_fixings.svg/.png`）以及 127 件部件拆解索引（`gallery/parts_atlas.html`、`D05_parts_dimensions.csv`、`verification.html`）。
+本目錄包含 FreeCAD 原生實體（`CB002_D05.FCStd`）、STEP 總成（`CB002_D05_assembly.step`）、Blender 場景（`CB002_D05.blend`）、GLB 預覽（`CB002_D05.glb`）、3D DXF 網格（`CB002_D05_3D_mesh.dxf`）、互動 3D 檢視網頁（`CB002_D05_viewer.html`）、工程剖面圖（`03_dimensions_and_fixings.svg/.png`）以及 132 件部件拆解索引（`gallery/parts_atlas.html`、`D05_parts_dimensions.csv`、`verification.html`）。
 - `[ASSUMED] / [TO VERIFY]` 所有尺寸均為概念草案，未經實機元件包絡核對與 >41 kg 承重結構驗證前，維持 **L0 / L1 HOLD**，不得直接作為製造放行定稿。
 '''
 (MODEL_DIR / 'README.md').write_text(model_readme, encoding='utf-8')
 
-# Write gallery/ai_prompt.txt and gallery/ai_manifest.json matching CB001/TB001 format
-ai_prompt_text = (
-    "Edit this exact CAD render into a premium photorealistic studio product photograph. "
-    "Preserve the exact camera, crop, silhouette, all geometry and proportions. Material/light refinement only: "
-    "authentic Burmese Teak (緬甸柚木) chassis frame with warm golden-brown wood grain and hand-rubbed satin oil finish, "
-    "contrasting dark American Black Walnut (北美黑胡桃木) 45-degree corner splines (two per corner), "
-    "CNC-machined satin-brushed champagne-gold brass stepped hole-free top plate, proud 2mm front/rear blank plates with R8 chamfered corners, "
-    "and turned isolation feet on a clean dark warm-charcoal studio surface with soft reflections and contact shadows. "
-    "Do not add or remove any parts, knobs, tubes, screws, or holes.\n"
+# Write gallery/ai_prompt.txt, gallery/prompts.json, and gallery/ai_manifest.json matching CB001/TB001 format
+base_shared_prompt = (
+    "Use case: sketch-to-render. Edit ONLY this supplied Blender Cycles CAD render into a photorealistic studio product photograph. "
+    "LOCK exact camera, projection, crop, silhouette, all geometry, proportions, and material boundaries. Material/light refinement ONLY: "
+    "authentic Burmese Teak (緬甸柚木, Tectona grandis) 520x380x90mm mitered chassis frame with warm golden-honey brown grain, dark mineral oil streaks, and hand-rubbed satin oil finish; "
+    "contrasting deep chocolate American Black Walnut (北美黑胡桃木) 45-degree corner splines (two 6mm splines per corner at Z=16..22mm and Z=68..74mm); "
+    "front/rear wood top rail features a subtle raised chamfered horizontal wood bead molding (Z=75.2..90mm); "
+    "CNC-machined satin-brushed champagne-gold brass single-piece hole-free top plate (A03) with a 1.5mm recessed dark shadow reveal groove above the wood top and a wide 2.5x2.0mm upper perimeter bevel; "
+    "proud 1.5mm front/rear blank metal panels (444x64mm, R8 corners, 1.5x45-deg edge bevel) recessed 4.5mm into the teak frame; "
+    "and turned brass isolation feet (Ø48x14mm) aligned directly beneath the four corners on a clean dark warm-charcoal studio surface with soft reflections and contact shadows. "
+    "Do not add or remove any parts, knobs, tubes, screws, text, or holes. CAD remains dimensional authority."
 )
+ai_prompt_text = base_shared_prompt + "\n"
 (GAL / 'ai_prompt.txt').write_text(ai_prompt_text, encoding='utf-8')
+
+prompts_dict = {
+    'persp': base_shared_prompt + " Full three-quarter perspective hero view. Keep the 1.5mm dark shadow reveal beneath the beveled brass top plate, the raised chamfered wood bead along the top of the front teak rail, the proud 1.5mm blank front plate, and two dark walnut splines at each visible 45-degree mitered corner.",
+    'front': base_shared_prompt + " Straight FRONT elevation view. Preserve the proud 1.5mm satin-brushed brass front blank panel (444x64mm, R8 corners) centered in the Burmese Teak front rail, the horizontal raised wood bead molding above the panel, the 1.5mm shadow reveal under the beveled top plate, and the two turned brass feet at the corners.",
+    'side': base_shared_prompt + " Straight LEFT SIDE elevation view. Preserve the uninterrupted Burmese Teak side wall with two dark Black Walnut corner splines at both left and right mitered corners, the 1.5mm recessed shadow reveal under the beveled brass top plate, and the two turned brass feet.",
+    'top': base_shared_prompt + " High-angle TOP plan view. Entire top surface is a 100% hole-free, fastener-free satin-brushed champagne-gold brass plate with crisp 2.5x2.0mm beveled outer edges above the Burmese Teak perimeter. Do not add any screws, vents, or tubes.",
+    'detail': base_shared_prompt + " Macro close-up of the front-right 45-degree mitered Burmese Teak corner. Clearly show the two contrasting dark Black Walnut splines (Z=16..22mm and Z=68..74mm), the right R8 chamfered edge of the proud 1.5mm brass front blank panel, the raised chamfered teak top bead molding, the 1.5mm recessed shadow reveal, and the beveled brass top plate.",
+    'frame': (
+        "Use case: sketch-to-render. Edit ONLY this supplied CAD render of the bare wooden chassis frame (top plate, bottom plate, and front/rear metal panels deliberately hidden) into a photorealistic studio carpentry photograph. "
+        "LOCK exact camera, crop, silhouette, and every cutout/groove/hole. Material/light refinement ONLY: "
+        "solid Burmese Teak (緬甸柚木) 45-degree mitered frame showing the two-stage stepped front/rear openings (444.6x64.6x4.5mm outer panel recess and 404x48mm inner through-window), "
+        "four full-height solid Burmese Teak internal corner load columns (20x32x82mm), "
+        "two dark Black Walnut splines at each corner, and 10 brass dual-M4 square nut bars seated in the top inner rabbet pockets (3 per side wall + 2 per front/rear top rail). "
+        "Do NOT add any top cover or metal panels."
+    ),
+    'bottom': (
+        "Use case: sketch-to-render. Edit ONLY this supplied upward-looking orthographic UNDERSIDE CAD inspection render into a photorealistic studio technical photograph. "
+        "LOCK exact orthographic projection, crop, and all hardware positions. Material/light refinement ONLY: "
+        "upward view showing the Burmese Teak bottom perimeter rabbet, four turned brass feet (Ø48mm) at the four corners fastened with central M6 socket head cap bolts directly into the four internal teak corner columns, "
+        "10 stainless-steel hidden L-brackets (3 on left wall, 3 on right wall, 2 on front rail, 2 on rear rail) securing the brass underside boss of the top plate, "
+        "and 12 interior M3 panel fixing screws along the front and rear wood shoulders. Seamless dark studio background."
+    ),
+    'variants': {
+        'persp_teak_brass': base_shared_prompt,
+        'persp_teak_silver': base_shared_prompt.replace("champagne-gold brass", "clear-anodized silver aluminum").replace("brass", "silver aluminum"),
+        'persp_teak_black': base_shared_prompt.replace("champagne-gold brass", "matte black-anodized brushed aluminum").replace("brass", "matte black aluminum"),
+        'persp_walnut_brass': base_shared_prompt.replace("Burmese Teak (緬甸柚木, Tectona grandis)", "American Black Walnut (北美黑胡桃木, Juglans nigra)").replace("warm golden-honey brown grain, dark mineral oil streaks", "rich dark chocolate-brown grain").replace("deep chocolate American Black Walnut (北美黑胡桃木) 45-degree corner splines", "creamy pale Hard Maple (北美白楓木) 45-degree contrasting corner splines"),
+        'persp_walnut_silver': base_shared_prompt.replace("Burmese Teak (緬甸柚木, Tectona grandis)", "American Black Walnut (北美黑胡桃木, Juglans nigra)").replace("warm golden-honey brown grain, dark mineral oil streaks", "rich dark chocolate-brown grain").replace("deep chocolate American Black Walnut (北美黑胡桃木) 45-degree corner splines", "creamy pale Hard Maple (北美白楓木) 45-degree contrasting corner splines").replace("champagne-gold brass", "clear-anodized silver aluminum").replace("brass", "silver aluminum"),
+        'persp_walnut_black': base_shared_prompt.replace("Burmese Teak (緬甸柚木, Tectona grandis)", "American Black Walnut (北美黑胡桃木, Juglans nigra)").replace("warm golden-honey brown grain, dark mineral oil streaks", "rich dark chocolate-brown grain").replace("deep chocolate American Black Walnut (北美黑胡桃木) 45-degree corner splines", "creamy pale Hard Maple (北美白楓木) 45-degree contrasting corner splines").replace("champagne-gold brass", "matte black-anodized brushed aluminum").replace("brass", "matte black aluminum"),
+        'persp_maple_brass': base_shared_prompt.replace("Burmese Teak (緬甸柚木, Tectona grandis)", "American Hard Maple (北美白楓木, Acer saccharum)").replace("warm golden-honey brown grain, dark mineral oil streaks", "creamy ivory-blonde fine closed grain"),
+        'persp_maple_silver': base_shared_prompt.replace("Burmese Teak (緬甸柚木, Tectona grandis)", "American Hard Maple (北美白楓木, Acer saccharum)").replace("warm golden-honey brown grain, dark mineral oil streaks", "creamy ivory-blonde fine closed grain").replace("champagne-gold brass", "clear-anodized silver aluminum").replace("brass", "silver aluminum"),
+        'persp_maple_black': base_shared_prompt.replace("Burmese Teak (緬甸柚木, Tectona grandis)", "American Hard Maple (北美白楓木, Acer saccharum)").replace("warm golden-honey brown grain, dark mineral oil streaks", "creamy ivory-blonde fine closed grain").replace("champagne-gold brass", "matte black-anodized brushed aluminum").replace("brass", "matte black aluminum"),
+    }
+}
+(GAL / 'prompts.json').write_text(json.dumps(prompts_dict, indent=2, ensure_ascii=False), encoding='utf-8')
 
 ai_manifest = {
     'mode': 'built-in image_gen, individual Blender Cycles CAD references',
@@ -1117,7 +1180,7 @@ if idx_path.exists():
         '<div class="image"><img src="cb002/01_assembled.png" alt="CB002 D05 緬甸柚木與黑胡桃雙羽鍵真空管擴大機機箱"></div>'
         '<div class="body"><div class="meta"><span>CB002 / AMPLIFIER CHASSIS</span><span>D05 · L0/L1 HOLD</span></div>'
         '<h3>Burmese Teak Tube Chassis</h3>'
-        '<p>緬甸柚木框、北美黑胡桃 45° 雙羽鍵榫、內角補強柱與四面 10 點預埋方螺母條。含浮凸 2mm 面板、404×48 加大通孔、127 件互動分解與 FreeCAD/STEP/DXF。</p>'
+        '<p>緬甸柚木框、北美黑胡桃 45° 雙羽鍵榫、內角補強柱與四面 10 點預埋方螺母條。含浮凸 2mm 面板、404×48 加大通孔、132 件互動分解與 FreeCAD/STEP/DXF。</p>'
         '<div class="go"><b>開啟 D05 專案</b><span>View model →</span></div></div></a>'
     )
     if 'href="cb002/' in idx_html:

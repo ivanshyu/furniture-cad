@@ -6,22 +6,35 @@
   "overall_depth_mm": 380.0,
   "wood_frame_height_mm": 90.0,
   "wood_wall_thickness_mm": 20.0,
-  "top_lower_skirt_height_mm": 8.0,
-  "top_upper_platform_height_mm": 5.0,
-  "top_upper_inset_mm": 10.0,
+  "top_shadow_reveal_height_mm": 1.5,
+  "top_shadow_reveal_inset_mm": 2.5,
+  "top_beveled_plate_height_mm": 10.5,
+  "top_upper_bevel_mm": [
+    2.5,
+    2.0
+  ],
   "top_underside_boss_height_mm": 4.0,
+  "bottom_plate_dimensions_mm": [
+    488.0,
+    348.0,
+    4.0
+  ],
   "panel_width_mm": 444.0,
   "panel_height_mm": 64.0,
   "panel_thickness_mm": 6.0,
-  "panel_rebate_depth_mm": 4.0,
-  "panel_protrusion_mm": 2.0,
-  "wood_shoulder_thickness_mm": 16.0,
+  "panel_rebate_depth_mm": 4.5,
+  "panel_protrusion_mm": 1.5,
+  "wood_shoulder_thickness_mm": 15.5,
   "inner_window_width_mm": 404.0,
   "inner_window_height_mm": 48.0,
-  "corner_joinery": "45-deg Mitered Joint + 2x 5mm Black Walnut Splines (Z=21..26, 64..69) + 22x22x78 Burmese Teak Internal Corner Block",
+  "corner_joinery": "45-deg Mitered Joint + 2x 6mm Black Walnut Splines (Z=16..22, 68..74) + 20x32x82 Full-Height Burmese Teak Load Column + A04 Recessed Structural Bottom Plate",
   "hidden_top_fixing_mounts": 10,
   "side_square_nut_bars": 6,
   "front_rear_square_nut_bars": 4,
   "foot_diameter_mm": 48.0,
-  "foot_height_mm": 14.0
+  "foot_height_mm": 14.0,
+  "foot_center_xy_mm": [
+    30.0,
+    38.0
+  ]
 }

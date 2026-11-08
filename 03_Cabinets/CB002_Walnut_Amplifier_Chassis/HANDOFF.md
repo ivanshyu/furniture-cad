@@ -7,14 +7,13 @@
 3. 最新需求：`design/D05_stepped_opening.md`；頂板固定：`design/D04_hidden_top.md`。
 4. 四張原始參考：`reference/1-照片-1.jpg` 至 `reference/4-照片-4.jpg`，來源限制見 `reference/sources.md`、`research/evidence_register.md`。
 
-## 當前狀態（2026-10-16 已完成 D05 生成、幾何強化與驗證）
+## 當前狀態（2026-11-06 已完成 S05–S10 參考圖校準、D05/D06 物理合理性強化與驗證）
 
-- **最新完整生成與驗證版為 D05**：位於 `output/D05/`，已完整產出 `CB002_D05.FCStd`、`CB002_D05_assembly.step`、25 個分件 STEP（W01–W04、A01–A03、F01–F04、CB01–CB04、LB0–RB2、FB0–BB1）、`BOM.csv`、`validation.txt`、組裝渲染 `01_assembled.png`、爆炸視圖 `02_exploded.png`、工程剖面與尺寸圖 `03_dimensions_and_fixings.svg/.png`、底部固定檢視 `04_underside_fixings.png` 與裸木框二級鏤空檢視 `05_stepped_wood_frame.png`。
-- **本輪 D05 針對原廠照片（S01–S04）與使用者指定材質／結構之優化**：
-  1. **前後面板浮凸 $2\text{ mm}$ ＋ 加大 $404 \times 48\text{ mm}$ 貫通接線窗**：第一級外側 $444.6 \times 64.6 \times 4.0$（$R8.3$）嵌槽放入 $444 \times 64 \times 6$ 倒角面板（**面板嵌入 $4\text{ mm}$、向外浮凸於木框完成面 $2\text{ mm}$**）；第二級中央貫通窗口高度由 $40\text{ mm}$ **加大至 $48.0\text{ mm}$**（$404 \times 48 \times 16.0$，$R6.0$），以容納 ALPS RK50 與表頭；四周保留加厚至 **$16.0\text{ mm}$** 之實木肩（左右寬 $20\text{ mm}$、上下寬 $8\text{ mm}$），由機內 6 組 $M3 \times 20$ 穿過木肩鎖入面板背面盲牙。
-  2. **緬甸柚木框 ＋ 北美黑胡桃 45° 斜角雙羽鍵榫 ＋ 內部實木補強角柱**：主框（`W01..W04`）與 4 支 $22 \times 22 \times 78\text{ mm}$ 內角補強柱（`CB01..CB04`）採 **緬甸柚木（Burmese Teak）**，四角 45° 斜接並嵌入 8 片 $14 \times 14 \times 5\text{ mm}$ **北美黑胡桃木（American Black Walnut）** 三角形羽鍵（`SP01..SP08`，$Z=21..26$ 與 $Z=64..69\text{ mm}$）。
-  3. **四面木框 10 點上止口垂直盲槽預埋雙孔方螺母條（All-4-Wall Top-Drop Square Nut Bars）**：還原照片 S04（ALPS RK50 正上方之前木框預埋螺母），除左右側壁各 3 組（`LB0..RB2`）外，**前後木框上橫樑（$X=185, 335$，$Z=69..90\text{ mm}$）亦增設各 2 組上止口盲槽預埋雙孔方螺母條（`FB0..BB1_SquareNutBar`，$20 \times 14 \times 4\text{ mm}$）與 $16\text{ mm}$ 高緊湊型 L 支架（$Z=70..86\text{ mm}$，完全不遮擋 $48\text{ mm}$ 窗口）**，將前後細木樑直接鎖固於 $13\text{ mm}$ 厚金屬頂板。
-  4. **雙層階梯頂板与底部腳墊**：下層外周 $8\text{ mm}$＋上層內縮 $10\text{ mm}$ 厚 $5\text{ mm}$＋底部定位凸台 $4\text{ mm}$，頂面 100% 無外露螺絲孔；底部配 4 顆 $\varnothing 48 \times 14\text{ mm}$ 車削金屬腳墊。
+- **最新完整生成與驗證版為 D05/D06（132 件實體）**：位於 `output/D05/`（並同步至 `models/D05/` 與 `docs/cb002/`），已完整產出 `CB002_D05.FCStd`、`CB002_D05_assembly.step`、34 個分件 STEP、`BOM.csv`、`validation.txt`、組裝渲染 `01_assembled.png`、爆炸視圖 `02_exploded.png`、工程剖面與物理驗算圖 `03_dimensions_and_fixings.svg/.png`、底部固定檢視 `04_underside_fixings.png` 與裸木框檢視 `05_stepped_wood_frame.png`。
+- **2026-11-06 針對新增高解析度參考圖（S05–S10，`IMG_1121`–`IMG_1126`）與 3D 物理合理性之關鍵升級**：
+  1. **消除原 D05 腳墊「空中漂浮」物理缺陷 ＋ 建立 $>41\text{ kg}$ 四角連續受壓傳力柱**：新增內嵌於四面木框下止口（$Z=0..4\text{ mm}$）之 **`A04_Bottom_Plate`（$488 \times 348 \times 4\text{ mm}$ 承重金屬底板，含 12 道散熱槽與 10 個 $\varnothing 11\text{ mm}$ 起子通道）**，並將四角內部緬甸柚木柱（`CB01..CB04`）增高至 **$20 \times 32 \times 82\text{ mm}$（$Z=4..86\text{ mm}$）**，頂端直接承托頂板 `A03` 下凸台（$Z=86\text{ mm}$），底端透過 `A04` 底板與 4 支 **`M6×30` 貫穿螺栓（`FBolt01..04`）** 鎖緊正下方的 `F01..04` 車削金屬腳墊（中心 $(30, 38)$），使 $>41\text{ kg}$ 重載具備 100% 剛性連續傳力路徑。
+  2. **導入 `S10`（`IMG_1126`）微距幾何細節**：頂板 `A03` 改為具 **$1.5\text{ mm}$ 底部退縮懸浮陰影溝（Shadow Reveal，$Z=90..91.5\text{ mm}$）與 $2.5 \times 2.0\text{ mm}$ 頂緣寬幅斜切**之厚實金屬板；前後木框上緣（$Z=75.2..90\text{ mm}$）增設微距可見之**雙斜邊立體浮雕木飾條（Top Raised Chamfered Bead）**；前後 $6\text{ mm}$ 面板嵌入 $4.5\text{ mm}$、向外浮凸 $1.5\text{ mm}$。
+  3. **緬甸柚木框 ＋ 北美黑胡桃 45° 斜角雙羽鍵榫（優化為 $6\text{ mm}$ 厚，$Z=16..22, 68..74\text{ mm}$）＋ 四面 10 點上止口預埋雙孔方螺母條**。
 - **所有尺寸仍為 `[ASSUMED]` / `[TO VERIFY]` 概念草案**，成熟度維持 **L0 / L1 HOLD**，不得當作原廠尺寸或加工定稿。
 
 ## 接手任務

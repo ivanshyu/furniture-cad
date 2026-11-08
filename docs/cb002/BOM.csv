@@ -1,17 +1,19 @@
 Part,Quantity,Description,Status
-W01-W02,2,Burmese Teak 520x20x90 with 45-deg miter + 2 spline slots + outer 444.6x64.6x4 rebate + inner 404x48 window + 2 top-rabbet nut mortises,ASSUMED
-W03-W04,2,Burmese Teak 20x380x90 with 45-deg miter + 2 spline slots + 3 top-rabbet drop-in square nut mortises,ASSUMED
-SP01-SP08,8,American Black Walnut corner spline (14x14x5mm right-triangle across 45-deg miter at Z=21..26 & Z=64..69),ASSUMED
-CB01-CB04,4,Burmese Teak internal corner reinforcement block 22x22x78mm (per S04 corner post),ASSUMED
-A01-A02,2,Chamfered Brass/Aluminium 444x64x6 R8 panel blanks (4mm recessed / 2mm proud of wood) with 6x M3 blind holes,ASSUMED
-A03,1,Two-tier stepped top plate 520x380 (lower 8 + upper 5 + boss 4) with 10-point hidden underside fixing,ASSUMED
-F01-F04,4,CNC machined gold foot Ø48x14 with chamfer and groove,ASSUMED
+W01-W02,2,Burmese Teak 520x20x90 with 45-deg miter + S10 top raised bead V-groove + 2 spline slots + outer 444.6x64.6x4.5 rebate + inner 404x48 window + top/bottom rabbets + 2 nut mortises,ASSUMED
+W03-W04,2,Burmese Teak 20x380x90 with 45-deg miter + 2 spline slots + top/bottom rabbets + 3 drop-in square nut mortises,ASSUMED
+SP01-SP08,8,American Black Walnut corner spline (14x14x6mm right-triangle across 45-deg miter at Z=16..22 & Z=68..74 per S05/S09),ASSUMED
+CB01-CB04,4,Burmese Teak full-height load-bearing corner column 48x48x82mm (Z=4..86 direct compression post between Top Plate & Bottom Plate/Feet),ASSUMED
+A01-A02,2,Chamfered Brass/Aluminium 444x64x6 R8 panel blanks (4.5mm recessed / 1.5mm proud of wood) with 6x M3 blind holes,ASSUMED
+A03,1,Beveled solid top plate 520x380 (1.5mm shadow reveal + 10.5mm beveled body + 4mm underside boss per S10) with 10-point hidden fixing,ASSUMED
+A04,1,Recessed structural metal bottom plate 488x348x4mm (Z=0..4 in bottom wood rabbet) with 12 cooling slots & 10 Ø11mm screwdriver access ports,ASSUMED
+F01-F04,4,CNC machined gold foot Ø48x14 at (44,44) directly beneath CB01..04 load columns,ASSUMED
+FBolt01-04,4,M6x30 socket head cap through-bolt clamping F01..04 foot + A04 bottom plate + CB01..04 corner column,ASSUMED
 LB0-RB2,6,3mm stainless/aluminium side internal L-bracket (24mm wide x 22mm tall),ASSUMED
 FB0-BB1,4,3mm stainless/aluminium front/rear compact internal L-bracket (24mm wide x 16mm tall above window),ASSUMED
 Side_SquareNutBar,6,Drop-in dual-M4 square nut bar 20x16x4 in left/right top-rabbet blind mortise,ASSUMED
 FrontRear_SquareNutBar,4,Drop-in dual-M4 square nut bar 20x14x4 in front/rear top-rabbet blind mortise (per S04),ASSUMED
-M3x20,12,Front/rear panel interior socket button head screws through 16mm wood shoulder,ASSUMED
-M3 washer,12,Ø7x1mm flat washer resting on 16mm wood shoulder,ASSUMED
+M3x20,12,Front/rear panel interior socket button head screws through 15.5mm wood shoulder,ASSUMED
+M3 washer,12,Ø7x1mm flat washer resting on 15.5mm wood shoulder,ASSUMED
 M4x8,10,Upward top-plate fixing socket head cap screws (6 side + 4 front/rear),ASSUMED
 M4x14,20,Horizontal bracket screws into drop-in square nut bars (12 side + 8 front/rear),ASSUMED
 M4 washer,30,Ø9x1mm flat washer,ASSUMED

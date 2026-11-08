@@ -3,59 +3,59 @@
     {
       "id": "P001",
       "name": "W01_Front_Teak",
-      "component": "前緬甸柚木框 W01（45°斜接＋外槽深4＋404×48通孔＋上止口雙盲槽）",
+      "component": "前緬甸柚木框 W01（45°斜接＋S10頂部雙斜邊飾條＋外槽深4.5＋404×48通孔＋上下止口）",
       "material": "緬甸柚木",
       "dimensions_mm": [
         520.0,
         20.0,
         90.0
       ],
-      "volume_mm3": 450067.99,
+      "volume_mm3": 436232.62,
       "status": "PASS"
     },
     {
       "id": "P002",
       "name": "W02_Rear_Teak",
-      "component": "後緬甸柚木框 W02（45°斜接＋外槽深4＋404×48通孔＋上止口雙盲槽）",
+      "component": "後緬甸柚木框 W02（45°斜接＋S10頂部雙斜邊飾條＋外槽深4.5＋404×48通孔＋上下止口）",
       "material": "緬甸柚木",
       "dimensions_mm": [
         520.0,
         20.0,
         90.0
       ],
-      "volume_mm3": 450067.99,
+      "volume_mm3": 436232.62,
       "status": "PASS"
     },
     {
       "id": "P003",
       "name": "W03_Side_Teak",
-      "component": "左緬甸柚木側板 W03（45°斜接＋上止口 3 處方螺母盲槽）",
+      "component": "左緬甸柚木側板 W03（45°斜接＋上下止口＋3處方螺母盲槽）",
       "material": "緬甸柚木",
       "dimensions_mm": [
         20.0,
         380.0,
         90.0
       ],
-      "volume_mm3": 626903.88,
+      "volume_mm3": 620506.88,
       "status": "PASS"
     },
     {
       "id": "P004",
       "name": "W04_Side_Teak",
-      "component": "右緬甸柚木側板 W04（45°斜接＋上止口 3 處方螺母盲槽）",
+      "component": "右緬甸柚木側板 W04（45°斜接＋上下止口＋3處方螺母盲槽）",
       "material": "緬甸柚木",
       "dimensions_mm": [
         20.0,
         380.0,
         90.0
       ],
-      "volume_mm3": 626903.88,
+      "volume_mm3": 620506.88,
       "status": "PASS"
     },
     {
       "id": "P005",
       "name": "A01_Front_Blank",
-      "component": "前浮凸倒角金屬面板 A01（444×64×6，嵌深4／浮凸2mm）",
+      "component": "前浮凸倒角金屬面板 A01（444×64×6，嵌深4.5／浮凸1.5mm）",
       "material": "黃銅／陽極鋁",
       "dimensions_mm": [
         444.0,
@@ -68,7 +68,7 @@
     {
       "id": "P006",
       "name": "A02_Rear_Blank",
-      "component": "後浮凸倒角金屬面板 A02（444×64×6，嵌深4／浮凸2mm）",
+      "component": "後浮凸倒角金屬面板 A02（444×64×6，嵌深4.5／浮凸1.5mm）",
       "material": "黃銅／陽極鋁",
       "dimensions_mm": [
         444.0,
@@ -81,226 +81,291 @@
     {
       "id": "P007",
       "name": "A03_Stepped_Hidden_Top",
-      "component": "雙層階梯隱藏固定頂板 A03（下層8＋上層5＋凸台4，頂面無孔）",
+      "component": "S10 懸浮斜切無孔頂板 A03（1.5mm退縮陰影縫＋10.5mm斜切主體＋4mm下凸台）",
       "material": "黃銅／陽極鋁",
       "dimensions_mm": [
         520.0,
         380.0,
-        17.0
+        16.0
       ],
-      "volume_mm3": 3128712.07,
+      "volume_mm3": 3007673.2,
       "status": "PASS"
     },
     {
       "id": "P008",
       "name": "F01_Foot",
-      "component": "車削金屬腳墊 F01（Ø48×14mm）",
+      "component": "車削金屬腳墊 F01（Ø48×14mm，中心 (30,38) 對齊承重角柱）",
       "material": "黃銅／陽極鋁",
       "dimensions_mm": [
         48.0,
         47.985,
         14.0
       ],
-      "volume_mm3": 24709.09,
+      "volume_mm3": 24069.26,
       "status": "PASS"
     },
     {
       "id": "P009",
       "name": "F02_Foot",
-      "component": "車削金屬腳墊 F02（Ø48×14mm）",
+      "component": "車削金屬腳墊 F02（Ø48×14mm，中心 (30,38) 對齊承重角柱）",
       "material": "黃銅／陽極鋁",
       "dimensions_mm": [
         48.0,
         47.985,
         14.0
       ],
-      "volume_mm3": 24709.09,
+      "volume_mm3": 24069.26,
       "status": "PASS"
     },
     {
       "id": "P010",
       "name": "F03_Foot",
-      "component": "車削金屬腳墊 F03（Ø48×14mm）",
+      "component": "車削金屬腳墊 F03（Ø48×14mm，中心 (30,38) 對齊承重角柱）",
       "material": "黃銅／陽極鋁",
       "dimensions_mm": [
         48.0,
         47.985,
         14.0
       ],
-      "volume_mm3": 24709.09,
+      "volume_mm3": 24069.26,
       "status": "PASS"
     },
     {
       "id": "P011",
       "name": "F04_Foot",
-      "component": "車削金屬腳墊 F04（Ø48×14mm）",
+      "component": "車削金屬腳墊 F04（Ø48×14mm，中心 (30,38) 對齊承重角柱）",
       "material": "黃銅／陽極鋁",
       "dimensions_mm": [
         48.0,
         47.985,
         14.0
       ],
-      "volume_mm3": 24709.09,
+      "volume_mm3": 24069.26,
       "status": "PASS"
     },
     {
       "id": "P012",
       "name": "CB01_CornerBlock_FL",
-      "component": "左前內角補強柚木柱 CB01（22×22×78，倒角8mm）",
+      "component": "左前全高承重柚木角柱 CB01（20×32×82，Z=4..86 連續傳力柱）",
       "material": "緬甸柚木",
       "dimensions_mm": [
-        22.0,
-        22.0,
-        78.0
+        20.0,
+        32.0,
+        82.0
       ],
-      "volume_mm3": 30108.0,
+      "volume_mm3": 47739.98,
       "status": "PASS"
     },
     {
       "id": "P013",
       "name": "CB02_CornerBlock_FR",
-      "component": "右前內角補強柚木柱 CB02（22×22×78，倒角8mm）",
+      "component": "右前全高承重柚木角柱 CB02（20×32×82，Z=4..86 連續傳力柱）",
       "material": "緬甸柚木",
       "dimensions_mm": [
-        22.0,
-        22.0,
-        78.0
+        20.0,
+        32.0,
+        82.0
       ],
-      "volume_mm3": 30108.0,
+      "volume_mm3": 47739.98,
       "status": "PASS"
     },
     {
       "id": "P014",
       "name": "CB03_CornerBlock_RR",
-      "component": "右後內角補強柚木柱 CB03（22×22×78，倒角8mm）",
+      "component": "右後全高承重柚木角柱 CB03（20×32×82，Z=4..86 連續傳力柱）",
       "material": "緬甸柚木",
       "dimensions_mm": [
-        22.0,
-        22.0,
-        78.0
+        20.0,
+        32.0,
+        82.0
       ],
-      "volume_mm3": 30108.0,
+      "volume_mm3": 47739.98,
       "status": "PASS"
     },
     {
       "id": "P015",
       "name": "CB04_CornerBlock_RL",
-      "component": "左後內角補強柚木柱 CB04（22×22×78，倒角8mm）",
+      "component": "左後全高承重柚木角柱 CB04（20×32×82，Z=4..86 連續傳力柱）",
       "material": "緬甸柚木",
       "dimensions_mm": [
-        22.0,
-        22.0,
-        78.0
+        20.0,
+        32.0,
+        82.0
       ],
-      "volume_mm3": 30108.0,
+      "volume_mm3": 47739.98,
       "status": "PASS"
     },
     {
       "id": "P016",
       "name": "SP01_Spline_FL",
-      "component": "黑胡桃 45° 雙羽鍵 SP01 · 左前角（14×14×5mm, Z=21..26）",
+      "component": "黑胡桃 45° 雙羽鍵 SP01 · 左前角（14×14×6mm, Z=16..22）",
       "material": "北美黑胡桃木",
       "dimensions_mm": [
         14.0,
         14.0,
-        5.0
+        6.0
       ],
-      "volume_mm3": 490.0,
+      "volume_mm3": 588.0,
       "status": "PASS"
     },
     {
       "id": "P017",
       "name": "SP02_Spline_FR",
-      "component": "黑胡桃 45° 雙羽鍵 SP02 · 右前角（14×14×5mm, Z=21..26）",
+      "component": "黑胡桃 45° 雙羽鍵 SP02 · 右前角（14×14×6mm, Z=16..22）",
       "material": "北美黑胡桃木",
       "dimensions_mm": [
         14.0,
         14.0,
-        5.0
+        6.0
       ],
-      "volume_mm3": 490.0,
+      "volume_mm3": 588.0,
       "status": "PASS"
     },
     {
       "id": "P018",
       "name": "SP03_Spline_RR",
-      "component": "黑胡桃 45° 雙羽鍵 SP03 · 右後角（14×14×5mm, Z=21..26）",
+      "component": "黑胡桃 45° 雙羽鍵 SP03 · 右後角（14×14×6mm, Z=16..22）",
       "material": "北美黑胡桃木",
       "dimensions_mm": [
         14.0,
         14.0,
-        5.0
+        6.0
       ],
-      "volume_mm3": 490.0,
+      "volume_mm3": 588.0,
       "status": "PASS"
     },
     {
       "id": "P019",
       "name": "SP04_Spline_RL",
-      "component": "黑胡桃 45° 雙羽鍵 SP04 · 左後角（14×14×5mm, Z=21..26）",
+      "component": "黑胡桃 45° 雙羽鍵 SP04 · 左後角（14×14×6mm, Z=16..22）",
       "material": "北美黑胡桃木",
       "dimensions_mm": [
         14.0,
         14.0,
-        5.0
+        6.0
       ],
-      "volume_mm3": 490.0,
+      "volume_mm3": 588.0,
       "status": "PASS"
     },
     {
       "id": "P020",
       "name": "SP05_Spline_FL",
-      "component": "黑胡桃 45° 雙羽鍵 SP05 · 左前角（14×14×5mm, Z=64..69）",
+      "component": "黑胡桃 45° 雙羽鍵 SP05 · 左前角（14×14×6mm, Z=68..74）",
       "material": "北美黑胡桃木",
       "dimensions_mm": [
         14.0,
         14.0,
-        5.0
+        6.0
       ],
-      "volume_mm3": 490.0,
+      "volume_mm3": 588.0,
       "status": "PASS"
     },
     {
       "id": "P021",
       "name": "SP06_Spline_FR",
-      "component": "黑胡桃 45° 雙羽鍵 SP06 · 右前角（14×14×5mm, Z=64..69）",
+      "component": "黑胡桃 45° 雙羽鍵 SP06 · 右前角（14×14×6mm, Z=68..74）",
       "material": "北美黑胡桃木",
       "dimensions_mm": [
         14.0,
         14.0,
-        5.0
+        6.0
       ],
-      "volume_mm3": 490.0,
+      "volume_mm3": 588.0,
       "status": "PASS"
     },
     {
       "id": "P022",
       "name": "SP07_Spline_RR",
-      "component": "黑胡桃 45° 雙羽鍵 SP07 · 右後角（14×14×5mm, Z=64..69）",
+      "component": "黑胡桃 45° 雙羽鍵 SP07 · 右後角（14×14×6mm, Z=68..74）",
       "material": "北美黑胡桃木",
       "dimensions_mm": [
         14.0,
         14.0,
-        5.0
+        6.0
       ],
-      "volume_mm3": 490.0,
+      "volume_mm3": 588.0,
       "status": "PASS"
     },
     {
       "id": "P023",
       "name": "SP08_Spline_RL",
-      "component": "黑胡桃 45° 雙羽鍵 SP08 · 左後角（14×14×5mm, Z=64..69）",
+      "component": "黑胡桃 45° 雙羽鍵 SP08 · 左後角（14×14×6mm, Z=68..74）",
       "material": "北美黑胡桃木",
       "dimensions_mm": [
         14.0,
         14.0,
-        5.0
+        6.0
       ],
-      "volume_mm3": 490.0,
+      "volume_mm3": 588.0,
       "status": "PASS"
     },
     {
       "id": "P024",
+      "name": "A04_Bottom_Plate",
+      "component": "內嵌承重金屬底板 A04（488×348×4mm，含12道散熱槽與10處Ø11起子通道）",
+      "material": "黃銅／陽極鋁",
+      "dimensions_mm": [
+        488.0,
+        348.0,
+        4.0
+      ],
+      "volume_mm3": 613539.95,
+      "status": "PASS"
+    },
+    {
+      "id": "P025",
+      "name": "FBolt01_M6x30",
+      "component": "腳墊與底板承重貫穿螺栓 FBolt01（M6×30 內六角，鎖穿腳墊＋A04底板＋承重角柱）",
+      "material": "不鏽鋼五金",
+      "dimensions_mm": [
+        10.0,
+        9.997,
+        31.0
+      ],
+      "volume_mm3": 1070.89,
+      "status": "PASS"
+    },
+    {
+      "id": "P026",
+      "name": "FBolt02_M6x30",
+      "component": "腳墊與底板承重貫穿螺栓 FBolt02（M6×30 內六角，鎖穿腳墊＋A04底板＋承重角柱）",
+      "material": "不鏽鋼五金",
+      "dimensions_mm": [
+        10.0,
+        9.997,
+        31.0
+      ],
+      "volume_mm3": 1070.89,
+      "status": "PASS"
+    },
+    {
+      "id": "P027",
+      "name": "FBolt03_M6x30",
+      "component": "腳墊與底板承重貫穿螺栓 FBolt03（M6×30 內六角，鎖穿腳墊＋A04底板＋承重角柱）",
+      "material": "不鏽鋼五金",
+      "dimensions_mm": [
+        10.0,
+        9.997,
+        31.0
+      ],
+      "volume_mm3": 1070.89,
+      "status": "PASS"
+    },
+    {
+      "id": "P028",
+      "name": "FBolt04_M6x30",
+      "component": "腳墊與底板承重貫穿螺栓 FBolt04（M6×30 內六角，鎖穿腳墊＋A04底板＋承重角柱）",
+      "material": "不鏽鋼五金",
+      "dimensions_mm": [
+        10.0,
+        9.997,
+        31.0
+      ],
+      "volume_mm3": 1070.89,
+      "status": "PASS"
+    },
+    {
+      "id": "P029",
       "name": "LB0_Bracket",
       "component": "左側 #1 (LB0) · 3mm L 型隱藏支架（高22mm）",
       "material": "不鏽鋼五金",
@@ -313,7 +378,7 @@
       "status": "PASS"
     },
     {
-      "id": "P025",
+      "id": "P030",
       "name": "LB0_TopWasher",
       "component": "左側 #1 (LB0) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -326,7 +391,7 @@
       "status": "PASS"
     },
     {
-      "id": "P026",
+      "id": "P031",
       "name": "LB0_Up_M4x8",
       "component": "左側 #1 (LB0) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -339,7 +404,7 @@
       "status": "PASS"
     },
     {
-      "id": "P027",
+      "id": "P032",
       "name": "LB0_SquareNutBar",
       "component": "左側 #1 (LB0) · 上止口預埋雙孔方螺母條（20×16×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -352,7 +417,7 @@
       "status": "PASS"
     },
     {
-      "id": "P028",
+      "id": "P033",
       "name": "LB0_SideWasher0",
       "component": "左側 #1 (LB0) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -365,7 +430,7 @@
       "status": "PASS"
     },
     {
-      "id": "P029",
+      "id": "P034",
       "name": "LB0_Side_M4x14_0",
       "component": "左側 #1 (LB0) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -378,7 +443,7 @@
       "status": "PASS"
     },
     {
-      "id": "P030",
+      "id": "P035",
       "name": "LB0_SideWasher1",
       "component": "左側 #1 (LB0) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -391,7 +456,7 @@
       "status": "PASS"
     },
     {
-      "id": "P031",
+      "id": "P036",
       "name": "LB0_Side_M4x14_1",
       "component": "左側 #1 (LB0) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -404,7 +469,7 @@
       "status": "PASS"
     },
     {
-      "id": "P032",
+      "id": "P037",
       "name": "LB1_Bracket",
       "component": "左側 #2 (LB1) · 3mm L 型隱藏支架（高22mm）",
       "material": "不鏽鋼五金",
@@ -417,7 +482,7 @@
       "status": "PASS"
     },
     {
-      "id": "P033",
+      "id": "P038",
       "name": "LB1_TopWasher",
       "component": "左側 #2 (LB1) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -430,7 +495,7 @@
       "status": "PASS"
     },
     {
-      "id": "P034",
+      "id": "P039",
       "name": "LB1_Up_M4x8",
       "component": "左側 #2 (LB1) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -443,7 +508,7 @@
       "status": "PASS"
     },
     {
-      "id": "P035",
+      "id": "P040",
       "name": "LB1_SquareNutBar",
       "component": "左側 #2 (LB1) · 上止口預埋雙孔方螺母條（20×16×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -456,7 +521,7 @@
       "status": "PASS"
     },
     {
-      "id": "P036",
+      "id": "P041",
       "name": "LB1_SideWasher0",
       "component": "左側 #2 (LB1) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -469,7 +534,7 @@
       "status": "PASS"
     },
     {
-      "id": "P037",
+      "id": "P042",
       "name": "LB1_Side_M4x14_0",
       "component": "左側 #2 (LB1) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -482,7 +547,7 @@
       "status": "PASS"
     },
     {
-      "id": "P038",
+      "id": "P043",
       "name": "LB1_SideWasher1",
       "component": "左側 #2 (LB1) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -495,7 +560,7 @@
       "status": "PASS"
     },
     {
-      "id": "P039",
+      "id": "P044",
       "name": "LB1_Side_M4x14_1",
       "component": "左側 #2 (LB1) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -508,7 +573,7 @@
       "status": "PASS"
     },
     {
-      "id": "P040",
+      "id": "P045",
       "name": "LB2_Bracket",
       "component": "左側 #3 (LB2) · 3mm L 型隱藏支架（高22mm）",
       "material": "不鏽鋼五金",
@@ -521,7 +586,7 @@
       "status": "PASS"
     },
     {
-      "id": "P041",
+      "id": "P046",
       "name": "LB2_TopWasher",
       "component": "左側 #3 (LB2) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -534,7 +599,7 @@
       "status": "PASS"
     },
     {
-      "id": "P042",
+      "id": "P047",
       "name": "LB2_Up_M4x8",
       "component": "左側 #3 (LB2) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -547,7 +612,7 @@
       "status": "PASS"
     },
     {
-      "id": "P043",
+      "id": "P048",
       "name": "LB2_SquareNutBar",
       "component": "左側 #3 (LB2) · 上止口預埋雙孔方螺母條（20×16×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -560,7 +625,7 @@
       "status": "PASS"
     },
     {
-      "id": "P044",
+      "id": "P049",
       "name": "LB2_SideWasher0",
       "component": "左側 #3 (LB2) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -573,7 +638,7 @@
       "status": "PASS"
     },
     {
-      "id": "P045",
+      "id": "P050",
       "name": "LB2_Side_M4x14_0",
       "component": "左側 #3 (LB2) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -586,7 +651,7 @@
       "status": "PASS"
     },
     {
-      "id": "P046",
+      "id": "P051",
       "name": "LB2_SideWasher1",
       "component": "左側 #3 (LB2) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -599,7 +664,7 @@
       "status": "PASS"
     },
     {
-      "id": "P047",
+      "id": "P052",
       "name": "LB2_Side_M4x14_1",
       "component": "左側 #3 (LB2) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -612,7 +677,7 @@
       "status": "PASS"
     },
     {
-      "id": "P048",
+      "id": "P053",
       "name": "RB0_Bracket",
       "component": "右側 #1 (RB0) · 3mm L 型隱藏支架（高22mm）",
       "material": "不鏽鋼五金",
@@ -625,7 +690,7 @@
       "status": "PASS"
     },
     {
-      "id": "P049",
+      "id": "P054",
       "name": "RB0_TopWasher",
       "component": "右側 #1 (RB0) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -638,7 +703,7 @@
       "status": "PASS"
     },
     {
-      "id": "P050",
+      "id": "P055",
       "name": "RB0_Up_M4x8",
       "component": "右側 #1 (RB0) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -651,7 +716,7 @@
       "status": "PASS"
     },
     {
-      "id": "P051",
+      "id": "P056",
       "name": "RB0_SquareNutBar",
       "component": "右側 #1 (RB0) · 上止口預埋雙孔方螺母條（20×16×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -664,7 +729,7 @@
       "status": "PASS"
     },
     {
-      "id": "P052",
+      "id": "P057",
       "name": "RB0_SideWasher0",
       "component": "右側 #1 (RB0) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -677,7 +742,7 @@
       "status": "PASS"
     },
     {
-      "id": "P053",
+      "id": "P058",
       "name": "RB0_Side_M4x14_0",
       "component": "右側 #1 (RB0) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -690,7 +755,7 @@
       "status": "PASS"
     },
     {
-      "id": "P054",
+      "id": "P059",
       "name": "RB0_SideWasher1",
       "component": "右側 #1 (RB0) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -703,7 +768,7 @@
       "status": "PASS"
     },
     {
-      "id": "P055",
+      "id": "P060",
       "name": "RB0_Side_M4x14_1",
       "component": "右側 #1 (RB0) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -716,7 +781,7 @@
       "status": "PASS"
     },
     {
-      "id": "P056",
+      "id": "P061",
       "name": "RB1_Bracket",
       "component": "右側 #2 (RB1) · 3mm L 型隱藏支架（高22mm）",
       "material": "不鏽鋼五金",
@@ -729,7 +794,7 @@
       "status": "PASS"
     },
     {
-      "id": "P057",
+      "id": "P062",
       "name": "RB1_TopWasher",
       "component": "右側 #2 (RB1) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -742,7 +807,7 @@
       "status": "PASS"
     },
     {
-      "id": "P058",
+      "id": "P063",
       "name": "RB1_Up_M4x8",
       "component": "右側 #2 (RB1) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -755,7 +820,7 @@
       "status": "PASS"
     },
     {
-      "id": "P059",
+      "id": "P064",
       "name": "RB1_SquareNutBar",
       "component": "右側 #2 (RB1) · 上止口預埋雙孔方螺母條（20×16×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -768,7 +833,7 @@
       "status": "PASS"
     },
     {
-      "id": "P060",
+      "id": "P065",
       "name": "RB1_SideWasher0",
       "component": "右側 #2 (RB1) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -781,7 +846,7 @@
       "status": "PASS"
     },
     {
-      "id": "P061",
+      "id": "P066",
       "name": "RB1_Side_M4x14_0",
       "component": "右側 #2 (RB1) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -794,7 +859,7 @@
       "status": "PASS"
     },
     {
-      "id": "P062",
+      "id": "P067",
       "name": "RB1_SideWasher1",
       "component": "右側 #2 (RB1) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -807,7 +872,7 @@
       "status": "PASS"
     },
     {
-      "id": "P063",
+      "id": "P068",
       "name": "RB1_Side_M4x14_1",
       "component": "右側 #2 (RB1) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -820,7 +885,7 @@
       "status": "PASS"
     },
     {
-      "id": "P064",
+      "id": "P069",
       "name": "RB2_Bracket",
       "component": "右側 #3 (RB2) · 3mm L 型隱藏支架（高22mm）",
       "material": "不鏽鋼五金",
@@ -833,7 +898,7 @@
       "status": "PASS"
     },
     {
-      "id": "P065",
+      "id": "P070",
       "name": "RB2_TopWasher",
       "component": "右側 #3 (RB2) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -846,7 +911,7 @@
       "status": "PASS"
     },
     {
-      "id": "P066",
+      "id": "P071",
       "name": "RB2_Up_M4x8",
       "component": "右側 #3 (RB2) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -859,7 +924,7 @@
       "status": "PASS"
     },
     {
-      "id": "P067",
+      "id": "P072",
       "name": "RB2_SquareNutBar",
       "component": "右側 #3 (RB2) · 上止口預埋雙孔方螺母條（20×16×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -872,7 +937,7 @@
       "status": "PASS"
     },
     {
-      "id": "P068",
+      "id": "P073",
       "name": "RB2_SideWasher0",
       "component": "右側 #3 (RB2) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -885,7 +950,7 @@
       "status": "PASS"
     },
     {
-      "id": "P069",
+      "id": "P074",
       "name": "RB2_Side_M4x14_0",
       "component": "右側 #3 (RB2) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -898,7 +963,7 @@
       "status": "PASS"
     },
     {
-      "id": "P070",
+      "id": "P075",
       "name": "RB2_SideWasher1",
       "component": "右側 #3 (RB2) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -911,7 +976,7 @@
       "status": "PASS"
     },
     {
-      "id": "P071",
+      "id": "P076",
       "name": "RB2_Side_M4x14_1",
       "component": "右側 #3 (RB2) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -924,7 +989,7 @@
       "status": "PASS"
     },
     {
-      "id": "P072",
+      "id": "P077",
       "name": "FB0_Bracket",
       "component": "前上橫樑 #1 (FB0) · 3mm L 型隱藏支架（緊湊高16mm）",
       "material": "不鏽鋼五金",
@@ -937,7 +1002,7 @@
       "status": "PASS"
     },
     {
-      "id": "P073",
+      "id": "P078",
       "name": "FB0_TopWasher",
       "component": "前上橫樑 #1 (FB0) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -950,7 +1015,7 @@
       "status": "PASS"
     },
     {
-      "id": "P074",
+      "id": "P079",
       "name": "FB0_Up_M4x8",
       "component": "前上橫樑 #1 (FB0) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -963,7 +1028,7 @@
       "status": "PASS"
     },
     {
-      "id": "P075",
+      "id": "P080",
       "name": "FB0_SquareNutBar",
       "component": "前上橫樑 #1 (FB0) · 上止口預埋雙孔方螺母條（20×14×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -976,7 +1041,7 @@
       "status": "PASS"
     },
     {
-      "id": "P076",
+      "id": "P081",
       "name": "FB0_SideWasher0",
       "component": "前上橫樑 #1 (FB0) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -989,7 +1054,7 @@
       "status": "PASS"
     },
     {
-      "id": "P077",
+      "id": "P082",
       "name": "FB0_Side_M4x14_0",
       "component": "前上橫樑 #1 (FB0) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -1002,7 +1067,7 @@
       "status": "PASS"
     },
     {
-      "id": "P078",
+      "id": "P083",
       "name": "FB0_SideWasher1",
       "component": "前上橫樑 #1 (FB0) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -1015,7 +1080,7 @@
       "status": "PASS"
     },
     {
-      "id": "P079",
+      "id": "P084",
       "name": "FB0_Side_M4x14_1",
       "component": "前上橫樑 #1 (FB0) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -1028,7 +1093,7 @@
       "status": "PASS"
     },
     {
-      "id": "P080",
+      "id": "P085",
       "name": "FB1_Bracket",
       "component": "前上橫樑 #2 (FB1) · 3mm L 型隱藏支架（緊湊高16mm）",
       "material": "不鏽鋼五金",
@@ -1041,7 +1106,7 @@
       "status": "PASS"
     },
     {
-      "id": "P081",
+      "id": "P086",
       "name": "FB1_TopWasher",
       "component": "前上橫樑 #2 (FB1) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -1054,7 +1119,7 @@
       "status": "PASS"
     },
     {
-      "id": "P082",
+      "id": "P087",
       "name": "FB1_Up_M4x8",
       "component": "前上橫樑 #2 (FB1) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -1067,7 +1132,7 @@
       "status": "PASS"
     },
     {
-      "id": "P083",
+      "id": "P088",
       "name": "FB1_SquareNutBar",
       "component": "前上橫樑 #2 (FB1) · 上止口預埋雙孔方螺母條（20×14×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -1080,7 +1145,7 @@
       "status": "PASS"
     },
     {
-      "id": "P084",
+      "id": "P089",
       "name": "FB1_SideWasher0",
       "component": "前上橫樑 #2 (FB1) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -1093,7 +1158,7 @@
       "status": "PASS"
     },
     {
-      "id": "P085",
+      "id": "P090",
       "name": "FB1_Side_M4x14_0",
       "component": "前上橫樑 #2 (FB1) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -1106,7 +1171,7 @@
       "status": "PASS"
     },
     {
-      "id": "P086",
+      "id": "P091",
       "name": "FB1_SideWasher1",
       "component": "前上橫樑 #2 (FB1) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -1119,7 +1184,7 @@
       "status": "PASS"
     },
     {
-      "id": "P087",
+      "id": "P092",
       "name": "FB1_Side_M4x14_1",
       "component": "前上橫樑 #2 (FB1) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -1132,7 +1197,7 @@
       "status": "PASS"
     },
     {
-      "id": "P088",
+      "id": "P093",
       "name": "BB0_Bracket",
       "component": "後上橫樑 #1 (BB0) · 3mm L 型隱藏支架（緊湊高16mm）",
       "material": "不鏽鋼五金",
@@ -1145,7 +1210,7 @@
       "status": "PASS"
     },
     {
-      "id": "P089",
+      "id": "P094",
       "name": "BB0_TopWasher",
       "component": "後上橫樑 #1 (BB0) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -1158,7 +1223,7 @@
       "status": "PASS"
     },
     {
-      "id": "P090",
+      "id": "P095",
       "name": "BB0_Up_M4x8",
       "component": "後上橫樑 #1 (BB0) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -1171,7 +1236,7 @@
       "status": "PASS"
     },
     {
-      "id": "P091",
+      "id": "P096",
       "name": "BB0_SquareNutBar",
       "component": "後上橫樑 #1 (BB0) · 上止口預埋雙孔方螺母條（20×14×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -1184,7 +1249,7 @@
       "status": "PASS"
     },
     {
-      "id": "P092",
+      "id": "P097",
       "name": "BB0_SideWasher0",
       "component": "後上橫樑 #1 (BB0) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -1197,7 +1262,7 @@
       "status": "PASS"
     },
     {
-      "id": "P093",
+      "id": "P098",
       "name": "BB0_Side_M4x14_0",
       "component": "後上橫樑 #1 (BB0) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -1210,7 +1275,7 @@
       "status": "PASS"
     },
     {
-      "id": "P094",
+      "id": "P099",
       "name": "BB0_SideWasher1",
       "component": "後上橫樑 #1 (BB0) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -1223,7 +1288,7 @@
       "status": "PASS"
     },
     {
-      "id": "P095",
+      "id": "P100",
       "name": "BB0_Side_M4x14_1",
       "component": "後上橫樑 #1 (BB0) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -1236,7 +1301,7 @@
       "status": "PASS"
     },
     {
-      "id": "P096",
+      "id": "P101",
       "name": "BB1_Bracket",
       "component": "後上橫樑 #2 (BB1) · 3mm L 型隱藏支架（緊湊高16mm）",
       "material": "不鏽鋼五金",
@@ -1249,7 +1314,7 @@
       "status": "PASS"
     },
     {
-      "id": "P097",
+      "id": "P102",
       "name": "BB1_TopWasher",
       "component": "後上橫樑 #2 (BB1) · 頂板向 Ø9×1mm 平墊圈",
       "material": "不鏽鋼五金",
@@ -1262,7 +1327,7 @@
       "status": "PASS"
     },
     {
-      "id": "P098",
+      "id": "P103",
       "name": "BB1_Up_M4x8",
       "component": "後上橫樑 #2 (BB1) · 底部向上 M4×8 內六角螺絲（鎖頂板盲牙）",
       "material": "不鏽鋼五金",
@@ -1275,7 +1340,7 @@
       "status": "PASS"
     },
     {
-      "id": "P099",
+      "id": "P104",
       "name": "BB1_SquareNutBar",
       "component": "後上橫樑 #2 (BB1) · 上止口預埋雙孔方螺母條（20×14×4mm, M4×2）",
       "material": "黃銅／陽極鋁",
@@ -1288,7 +1353,7 @@
       "status": "PASS"
     },
     {
-      "id": "P100",
+      "id": "P105",
       "name": "BB1_SideWasher0",
       "component": "後上橫樑 #2 (BB1) · 水平向 Ø9×1mm 平墊圈 #1",
       "material": "不鏽鋼五金",
@@ -1301,7 +1366,7 @@
       "status": "PASS"
     },
     {
-      "id": "P101",
+      "id": "P106",
       "name": "BB1_Side_M4x14_0",
       "component": "後上橫樑 #2 (BB1) · 水平向 M4×14 螺絲 #1（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -1314,7 +1379,7 @@
       "status": "PASS"
     },
     {
-      "id": "P102",
+      "id": "P107",
       "name": "BB1_SideWasher1",
       "component": "後上橫樑 #2 (BB1) · 水平向 Ø9×1mm 平墊圈 #2",
       "material": "不鏽鋼五金",
@@ -1327,7 +1392,7 @@
       "status": "PASS"
     },
     {
-      "id": "P103",
+      "id": "P108",
       "name": "BB1_Side_M4x14_1",
       "component": "後上橫樑 #2 (BB1) · 水平向 M4×14 螺絲 #2（穿 6mm 木肩入方螺母條）",
       "material": "不鏽鋼五金",
@@ -1340,7 +1405,7 @@
       "status": "PASS"
     },
     {
-      "id": "P104",
+      "id": "P109",
       "name": "F_00_Washer",
       "component": "前面板固定點 #1 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1353,20 +1418,20 @@
       "status": "PASS"
     },
     {
-      "id": "P105",
+      "id": "P110",
       "name": "F_00_M3x20",
       "component": "前面板固定點 #1 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P106",
+      "id": "P111",
       "name": "F_01_Washer",
       "component": "前面板固定點 #2 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1379,20 +1444,20 @@
       "status": "PASS"
     },
     {
-      "id": "P107",
+      "id": "P112",
       "name": "F_01_M3x20",
       "component": "前面板固定點 #2 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P108",
+      "id": "P113",
       "name": "F_02_Washer",
       "component": "前面板固定點 #3 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1405,20 +1470,20 @@
       "status": "PASS"
     },
     {
-      "id": "P109",
+      "id": "P114",
       "name": "F_02_M3x20",
       "component": "前面板固定點 #3 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P110",
+      "id": "P115",
       "name": "F_03_Washer",
       "component": "前面板固定點 #4 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1431,20 +1496,20 @@
       "status": "PASS"
     },
     {
-      "id": "P111",
+      "id": "P116",
       "name": "F_03_M3x20",
       "component": "前面板固定點 #4 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P112",
+      "id": "P117",
       "name": "F_04_Washer",
       "component": "前面板固定點 #5 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1457,20 +1522,20 @@
       "status": "PASS"
     },
     {
-      "id": "P113",
+      "id": "P118",
       "name": "F_04_M3x20",
       "component": "前面板固定點 #5 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P114",
+      "id": "P119",
       "name": "F_05_Washer",
       "component": "前面板固定點 #6 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1483,20 +1548,20 @@
       "status": "PASS"
     },
     {
-      "id": "P115",
+      "id": "P120",
       "name": "F_05_M3x20",
       "component": "前面板固定點 #6 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P116",
+      "id": "P121",
       "name": "R_00_Washer",
       "component": "後面板固定點 #1 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1509,20 +1574,20 @@
       "status": "PASS"
     },
     {
-      "id": "P117",
+      "id": "P122",
       "name": "R_00_M3x20",
       "component": "後面板固定點 #1 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P118",
+      "id": "P123",
       "name": "R_01_Washer",
       "component": "後面板固定點 #2 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1535,20 +1600,20 @@
       "status": "PASS"
     },
     {
-      "id": "P119",
+      "id": "P124",
       "name": "R_01_M3x20",
       "component": "後面板固定點 #2 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P120",
+      "id": "P125",
       "name": "R_02_Washer",
       "component": "後面板固定點 #3 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1561,20 +1626,20 @@
       "status": "PASS"
     },
     {
-      "id": "P121",
+      "id": "P126",
       "name": "R_02_M3x20",
       "component": "後面板固定點 #3 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P122",
+      "id": "P127",
       "name": "R_03_Washer",
       "component": "後面板固定點 #4 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1587,20 +1652,20 @@
       "status": "PASS"
     },
     {
-      "id": "P123",
+      "id": "P128",
       "name": "R_03_M3x20",
       "component": "後面板固定點 #4 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P124",
+      "id": "P129",
       "name": "R_04_Washer",
       "component": "後面板固定點 #5 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1613,20 +1678,20 @@
       "status": "PASS"
     },
     {
-      "id": "P125",
+      "id": "P130",
       "name": "R_04_M3x20",
       "component": "後面板固定點 #5 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     },
     {
-      "id": "P126",
+      "id": "P131",
       "name": "R_05_Washer",
       "component": "後面板固定點 #6 · Ø7×1mm 平墊圈（承壓於 16mm 木肩）",
       "material": "不鏽鋼五金",
@@ -1639,24 +1704,24 @@
       "status": "PASS"
     },
     {
-      "id": "P127",
+      "id": "P132",
       "name": "R_05_M3x20",
       "component": "後面板固定點 #6 · M3×20 機內螺絲（穿 16mm 木肩入盲牙 3mm）",
       "material": "不鏽鋼五金",
       "dimensions_mm": [
         5.598,
-        22.2,
+        21.7,
         5.6
       ],
-      "volume_mm3": 191.38,
+      "volume_mm3": 187.84,
       "status": "PASS"
     }
   ],
   "group_mesh_counts": {
     "緬甸柚木主框 (W01–W04)": 4,
-    "金屬頂板與浮凸面板 (A01–A03)": 3,
-    "底部車削金屬腳墊 (F01–F04)": 4,
-    "內角實木補強柱 (CB01–CB04)": 4,
+    "金屬頂板、底板與浮凸面板 (A01–A04)": 4,
+    "底部車削腳墊與 M6 貫穿螺栓 (F01–F04)": 8,
+    "四角全高承重木柱 (CB01–CB04)": 4,
     "黑胡桃 45° 雙羽鍵 (SP01–SP08)": 8,
     "左右側隱藏支架與預埋方螺母 (6組)": 48,
     "前後上橫樑隱藏支架與預埋方螺母 (4組)": 32,
@@ -1666,6 +1731,6 @@
   "embedded_square_nut_bars": 10,
   "corner_splines": 8,
   "corner_reinforcement_blocks": 4,
-  "source_sha256": "b95cb6fa3469d89a676d91147ea13b127a9b8e4b694710ac7071c8cd444209a1",
+  "source_sha256": "8698572f2ab5b2cfc715c57ceb3cb5365d3fa87e9b732d2549600b20cfab11bf",
   "limitation": "Checks prove 100% geometric agreement between FreeCAD B-rep solids, STEP assembly, exported 3D DXF, and CSV bounds; all dimensions remain [ASSUMED]/[TO VERIFY] concept drafts (L0/L1 HOLD)."
 }

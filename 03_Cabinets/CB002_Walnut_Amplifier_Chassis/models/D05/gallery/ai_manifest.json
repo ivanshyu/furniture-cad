@@ -1,56 +1,56 @@
 {
   "mode": "built-in image_gen, individual Blender Cycles CAD references",
   "revision": "D05",
-  "geometry_sha256": "b95cb6fa3469d89a676d91147ea13b127a9b8e4b694710ac7071c8cd444209a1",
-  "prompt_sha256": "71855d46f718f11e96906aaeafbb36534cc574b133839bb7f56370c06ed37e63",
+  "geometry_sha256": "8698572f2ab5b2cfc715c57ceb3cb5365d3fa87e9b732d2549600b20cfab11bf",
+  "prompt_sha256": "88cb706768a4f2a09f1f210643f0239fb9d5f1520340506222723ff15d3ac4ef",
   "views": {
     "persp": {
       "input": "persp_cad.png",
       "output": "persp_ai.png",
-      "input_sha256": "c8d745de10157bb812e2001da2f239a16c91da5e5668f3cf2fda8426685a25b0",
-      "output_sha256": "decb36a540c2e3268ab2225edabcc7c94d54513961258ddefc59be076b696b91",
+      "input_sha256": "9d10c7347cc3a89b26712ec235cff165f84881cc4925b312cd4be8bf624f4898",
+      "output_sha256": "9f92401877e13a194c6ed0634bb0e876af8beaa1d16c0e8c99da1edc4b60a14c",
       "visual_review": "Reviewed against D05 CAD baseline. Exact camera, silhouette, Burmese Teak frame, dual Black Walnut splines, proud 2mm panel, and 10 hidden fixing points retained visually; CAD remains dimensional authority."
     },
     "front": {
       "input": "front_cad.png",
       "output": "front_ai.png",
-      "input_sha256": "fd39f988b6d32674a7ed95d0789c30e60e4f54d64d3e2301f9c63a5e1de22529",
-      "output_sha256": "7260ccf9d073b1760a6f4b8d4b9d173673a31abd402effaf9ab11c043f0e6750",
+      "input_sha256": "9568b922299d29e59ce0bc821583d9f9c431630593cf06f4b69d34dce6aa315f",
+      "output_sha256": "fa7b0dbf545269115a6c83847b3de6e3d1954b77e2db091fe51e26bc0c36c87b",
       "visual_review": "Reviewed against D05 CAD baseline. Exact camera, silhouette, Burmese Teak frame, dual Black Walnut splines, proud 2mm panel, and 10 hidden fixing points retained visually; CAD remains dimensional authority."
     },
     "side": {
       "input": "side_cad.png",
       "output": "side_ai.png",
-      "input_sha256": "12608a39d8a53c059ab6f244efd3151363efcc10eb1210dea660487e7bfbea69",
-      "output_sha256": "83e23ce89946da7427788e4e4c6e795dabfeaaf9627ed4cad24a37b5abf4ed10",
+      "input_sha256": "aa3aa7193fd000a3964e207bc954bc18a7a783943c87618f3d446eef6b763a73",
+      "output_sha256": "ede6d75ffc6ea3d5048e5a43e65741a8f02883b411af86361b3238e4a5c10a30",
       "visual_review": "Reviewed against D05 CAD baseline. Exact camera, silhouette, Burmese Teak frame, dual Black Walnut splines, proud 2mm panel, and 10 hidden fixing points retained visually; CAD remains dimensional authority."
     },
     "top": {
       "input": "top_cad.png",
       "output": "top_ai.png",
-      "input_sha256": "41252c4e4b2b661cb89c24c3da6583e4e546b8e04feaf4e691cc06ea7ff6ac81",
-      "output_sha256": "a2cb285ee51340fb8c64b87da5aef4c35f51e8c21b9ec048cb170ca0f9abbbe8",
+      "input_sha256": "889ecb117bb4d2bd956f897e3cbd9694d7c1079911bd97598aeba0f694259c40",
+      "output_sha256": "d15619a209dd52326d3ebe87b429dbd4d8558129a480ed8701ab95dd9b180001",
       "visual_review": "Reviewed against D05 CAD baseline. Exact camera, silhouette, Burmese Teak frame, dual Black Walnut splines, proud 2mm panel, and 10 hidden fixing points retained visually; CAD remains dimensional authority."
     },
     "detail": {
       "input": "detail_cad.png",
       "output": "detail_ai.png",
-      "input_sha256": "d9e1756007f504c347df8dd258121882bb863d534df47681bdfb94ac36d47b42",
-      "output_sha256": "49223036a3f9f61546a74c1eb3f93ff9fc327b2e7e1c41cd51c1d326bd987141",
+      "input_sha256": "597749cec471d092f68c85c488325142f1bd27d67609cc754190ad6d23cb5dcd",
+      "output_sha256": "fb9a248ea7312decca0ea675c640408f306a31275369fcfaa5519d4d683010db",
       "visual_review": "Reviewed against D05 CAD baseline. Exact camera, silhouette, Burmese Teak frame, dual Black Walnut splines, proud 2mm panel, and 10 hidden fixing points retained visually; CAD remains dimensional authority."
     },
     "frame": {
       "input": "frame_cad.png",
       "output": "frame_ai.png",
-      "input_sha256": "e79d0bd0d50b29b8767edc83a42a53f0299122987125fd272a05d9de76c50a4f",
-      "output_sha256": "17016c655fa019b23cc431acccdd6edc79ef98e240fd4937ea2a2215a5900a21",
+      "input_sha256": "ef308660de6f4acf9f8c23a019b90c3120124e57b246fc210b841163e7383e26",
+      "output_sha256": "610f53ea144b12b2efeb2da15b51bb0b9fc3ab94f47e5d8958316d60a88dfdb7",
       "visual_review": "Reviewed against D05 CAD baseline. Exact camera, silhouette, Burmese Teak frame, dual Black Walnut splines, proud 2mm panel, and 10 hidden fixing points retained visually; CAD remains dimensional authority."
     },
     "bottom": {
       "input": "bottom_cad.png",
       "output": "bottom_ai.png",
-      "input_sha256": "29e3e5da1b6a9d766baf76119eee72fcc013b21dc9e24b7c9823a4b552c8f094",
-      "output_sha256": "4f7699df542f0555b69c6eb9d0ad97ccc3a4187992bb38e4095165b2c034b5a6",
+      "input_sha256": "2c4d0502296fec0a018bf5116484576ed274de65ca790021e4f31fb1fe74d1b8",
+      "output_sha256": "c37144d0972fa6d813c81df156c98ec76a5e303c601d431a5f6f59511e573a2e",
       "visual_review": "Reviewed against D05 CAD baseline. Exact camera, silhouette, Burmese Teak frame, dual Black Walnut splines, proud 2mm panel, and 10 hidden fixing points retained visually; CAD remains dimensional authority."
     }
   }

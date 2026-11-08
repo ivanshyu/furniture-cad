@@ -25,14 +25,19 @@ bpy.ops.export_scene.gltf(
 )
 print('GLB EXPORTED:', OUT / 'CB002_D05.glb', flush=True)
 
-# Copy existing high-res renders into gallery views where applicable, and render remaining preset views
-shutil.copy2(OUT / '01_assembled.png', GAL / 'persp_ai.png')
+# Copy existing high-res CAD renders into *_cad.png baseline views (do not overwrite *_ai.png if already generated)
 shutil.copy2(OUT / '01_assembled.png', GAL / 'persp_cad.png')
-shutil.copy2(OUT / '04_underside_fixings.png', GAL / 'bottom_ai.png')
+if not (GAL / 'persp_ai.png').exists():
+    shutil.copy2(OUT / '01_assembled.png', GAL / 'persp_ai.png')
 shutil.copy2(OUT / '04_underside_fixings.png', GAL / 'bottom_cad.png')
-shutil.copy2(OUT / '05_stepped_wood_frame.png', GAL / 'frame_ai.png')
+if not (GAL / 'bottom_ai.png').exists():
+    shutil.copy2(OUT / '04_underside_fixings.png', GAL / 'bottom_ai.png')
 shutil.copy2(OUT / '05_stepped_wood_frame.png', GAL / 'frame_cad.png')
+if not (GAL / 'frame_ai.png').exists():
+    shutil.copy2(OUT / '05_stepped_wood_frame.png', GAL / 'frame_ai.png')
+shutil.copy2(OUT / '02_exploded.png', GAL / 'exploded_cad.png')
 shutil.copy2(OUT / '02_exploded.png', GAL / 'exploded_ai.png')
+shutil.copy2(OUT / '03_dimensions_and_fixings.png', GAL / 'sheet_cad.png')
 shutil.copy2(OUT / '03_dimensions_and_fixings.png', GAL / 'sheet_ai.png')
 
 scene = bpy.context.scene
@@ -64,8 +69,9 @@ for name, (pos, target, lens) in extra_views.items():
     cam.data.lens = lens
     cam.location = pos
     aim(cam, target)
-    out_file = GAL / f'{name}_ai.png'
+    out_file = GAL / f'{name}_cad.png'
     scene.render.filepath = str(out_file)
     bpy.ops.render.render(write_still=True)
-    shutil.copy2(out_file, GAL / f'{name}_cad.png')
+    if not (GAL / f'{name}_ai.png').exists():
+        shutil.copy2(out_file, GAL / f'{name}_ai.png')
     print('GALLERY VIEW DONE:', name, flush=True)
