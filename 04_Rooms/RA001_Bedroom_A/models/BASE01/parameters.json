@@ -1,11 +1,116 @@
 {
   "revision": "BASE01",
   "units": "mm",
-  "room": {"head_wall":3150,"foot_wall":5500,"depth":3200,"notch_depth":2100,"height":2485,"wall_thickness":120},
-  "wardrobe": {"length":2114,"depth":600,"height":2485,"upper_zone":470},
-  "boxing": {"drop":400,"projection":110,"start_x":2350,"end_x":5500},
-  "bed": {"width":1800,"total_depth":2050,"right_gap":0,"base_height":230,"mattress_height":250,"headboard_height":950,"headboard_depth":110},
-  "window": {"offset_from_head":1000,"width":1500,"sill":700,"height":1500},
-  "entrance": {"width":850},
-  "interpretation": "User confirmed 3150 wall-to-wall includes 600 wardrobe depth, leaving 2550. User reports aisle about 800. Provisional 1800-wide bed placed against window wall leaves 750 at wardrobe; bed exterior width and exact wall gap remain unmeasured."
+  "room": {
+    "head_wall": 3150,
+    "foot_wall": 5500,
+    "depth": 3200,
+    "notch_depth": 2100,
+    "height": 2485,
+    "wall_thickness": 120
+  },
+  "wardrobe": {
+    "length": 2114,
+    "depth": 600,
+    "height": 2485,
+    "upper_zone": 470,
+    "side": 18,
+    "right_filler": 50,
+    "door_widths": [
+      428,
+      428,
+      427,
+      381,
+      382
+    ],
+    "door_gap": 3,
+    "panel_thickness": 18,
+    "back_thickness": 9,
+    "drawer_heights": [
+      270,
+      270
+    ],
+    "lower_height": 2005,
+    "bottom_gap": 10,
+    "top_gap": 10,
+    "upper_door_height": 460,
+    "plinth": 80,
+    "front_at_head": true
+  },
+  "boxing": {
+    "drop": 400,
+    "projection": 110,
+    "start_x": 2350,
+    "end_x": 5500
+  },
+  "bed": {
+    "width": 1830,
+    "total_depth": 2030,
+    "right_gap": 0,
+    "base_height": 270,
+    "mattress_height": 250,
+    "headboard_height": 1100,
+    "headboard_depth": 120,
+    "product": "AH 好放放床頭／懸浮床底",
+    "size_option": "6尺（使用者確認）",
+    "platform_thickness": 90,
+    "recess": 180,
+    "headboard_shelf_bottom": 760,
+    "headboard_shelf_top": 970,
+    "source": "https://www.ahfurniture.com.tw/products/19b29_19b28"
+  },
+  "window": {
+    "offset_from_head": 1000,
+    "width": 1500,
+    "sill": 700,
+    "height": 1500
+  },
+  "entrance": {
+    "width": 850
+  },
+  "interpretation": "User confirmed 3150 wall-to-wall includes 600 wardrobe depth, leaving 2550. User reports aisle about 800. Provisional 1800-wide bed placed against window wall leaves 750 at wardrobe; bed exterior width and exact wall gap remain unmeasured.",
+  "cove": {
+    "span": 813,
+    "drop": 470,
+    "segments": 48,
+    "profile": "quadratic",
+    "status": "ASSUMED"
+  },
+  "materials": {
+    "cabinet": {
+      "brand": "EGGER",
+      "decor": "U705 Angora Grey",
+      "preview_hex": "#d6d1c8",
+      "status": "KNOWN",
+      "preview_status": "ASSUMED",
+      "source": "https://www.egger.com/en/furniture-interior-design/decors/U705_9",
+      "note": "User specified U705; surface finish unconfirmed. RGB is an approximate preview, not manufacturer colorimetry."
+    },
+    "floor": {
+      "brand": "Finfloor",
+      "decor": "哥拉摩爾橡木 / Glamour Oak",
+      "preview_hex": "#bdaa8e",
+      "status": "KNOWN",
+      "preview_status": "ASSUMED",
+      "source": "https://www.wecanyes.com.tw/finfloor/",
+      "note": "User specified decor; flat preview only, no exact grain or calibrated color."
+    },
+    "bamboo": {
+      "brand": "IKEA",
+      "decor": "NORDKISA 竹",
+      "preview_hex": "#b98f56",
+      "status": "KNOWN",
+      "preview_status": "ASSUMED"
+    }
+  },
+  "nordkisa": {
+    "width": 1200,
+    "depth": 470,
+    "height": 1860,
+    "wall_gap": 0,
+    "x": 3985,
+    "source": "https://www.ikea.com.tw/zh/products/wardrobes/solitaire-wardrobes/nordkisa-art-80439469",
+    "placement": "Bed-centred, against foot wall; no skirting allowance",
+    "detail_status": "ASSUMED"
+  }
 }

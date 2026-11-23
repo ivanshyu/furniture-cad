@@ -1,0 +1,70 @@
+{
+  "views": {
+    "entry": {
+      "position": [
+        3.18,
+        -1.1,
+        1.7
+      ],
+      "target": [
+        4.65,
+        -2.75,
+        1.0
+      ],
+      "label": "走道斜看床尾"
+    },
+    "bed": {
+      "position": [
+        4.585,
+        -0.65,
+        1.2
+      ],
+      "target": [
+        4.585,
+        -2.9,
+        1.08
+      ],
+      "label": "從床上看床尾"
+    },
+    "window": {
+      "position": [
+        5.2,
+        -1.6,
+        1.6
+      ],
+      "target": [
+        4.42,
+        -2.9,
+        1.0
+      ],
+      "label": "窗側斜看床尾"
+    }
+  },
+  "checks": {
+    "part_count": 164,
+    "foot_clearance_mm": 1170,
+    "boxing_bottom_mm": 2085,
+    "wardrobe_to_bed_mm": 720,
+    "bed_to_window_wall_mm": 0,
+    "maturity": "L1",
+    "dimension_definition_pending": false,
+    "bed_dimensions_pending": true,
+    "nordkisa_to_bed_mm": 700,
+    "nordkisa_to_boxing_mm": 225,
+    "wardrobe_width_chain_mm": 2114,
+    "door_and_drawer_front_count": 10,
+    "curved_profile_pending": true,
+    "wardrobe_orientation_pending": true
+  },
+  "placement": {
+    "width": 1200,
+    "depth": 470,
+    "height": 1860,
+    "wall_gap": 0,
+    "x": 3985,
+    "source": "https://www.ikea.com.tw/zh/products/wardrobes/solitaire-wardrobes/nordkisa-art-80439469",
+    "placement": "Bed-centred, against foot wall; no skirting allowance",
+    "detail_status": "ASSUMED"
+  },
+  "purpose": "CAD geometry reference, not actual photography"
+}

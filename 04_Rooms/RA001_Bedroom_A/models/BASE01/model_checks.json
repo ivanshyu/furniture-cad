@@ -1,10 +1,16 @@
 {
-  "part_count": 62,
-  "foot_clearance_mm": 1150,
+  "part_count": 164,
+  "foot_clearance_mm": 1170,
   "boxing_bottom_mm": 2085,
-  "wardrobe_to_bed_mm": 750,
+  "wardrobe_to_bed_mm": 720,
   "bed_to_window_wall_mm": 0,
   "maturity": "L1",
   "dimension_definition_pending": false,
-  "bed_dimensions_pending": true
+  "bed_dimensions_pending": true,
+  "nordkisa_to_bed_mm": 700,
+  "nordkisa_to_boxing_mm": 225,
+  "wardrobe_width_chain_mm": 2114,
+  "door_and_drawer_front_count": 10,
+  "curved_profile_pending": true,
+  "wardrobe_orientation_pending": true
 }
