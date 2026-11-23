@@ -1,0 +1,286 @@
+﻿part,type,X,Y,Z,size / width,height,corner R,drill axis XYZ,pilot depth
+EOS-01,OUTER rectangle lower left,0,0,0,470,470,3
+EOS-01,THRU circle centre,15,24,0,4.5
+EOS-01,THRU circle centre,15,174,0,4.5
+EOS-01,THRU circle centre,15,277,0,4.5
+EOS-01,THRU circle centre,15,446,0,4.5
+EOS-01,THRU circle centre,455,24,0,4.5
+EOS-01,THRU circle centre,455,174,0,4.5
+EOS-01,THRU circle centre,455,277,0,4.5
+EOS-01,THRU circle centre,455,446,0,4.5
+EOS-01,THRU circle centre,103,80,0,50.0
+EOS-01,THRU circle centre,103,212,0,50.0
+EOS-01,THRU circle centre,367,80,0,50.0
+EOS-01,THRU circle centre,367,212,0,50.0
+EOS-01,THRU circle centre,103,109,0,2.5
+EOS-01,THRU circle centre,77.885,65.5,0,2.5
+EOS-01,THRU circle centre,128.115,65.5,0,2.5
+EOS-01,THRU circle centre,103,241,0,2.5
+EOS-01,THRU circle centre,77.885,197.5,0,2.5
+EOS-01,THRU circle centre,128.115,197.5,0,2.5
+EOS-01,THRU circle centre,367,109,0,2.5
+EOS-01,THRU circle centre,341.885,65.5,0,2.5
+EOS-01,THRU circle centre,392.115,65.5,0,2.5
+EOS-01,THRU circle centre,367,241,0,2.5
+EOS-01,THRU circle centre,341.885,197.5,0,2.5
+EOS-01,THRU circle centre,392.115,197.5,0,2.5
+EOS-01,THRU rectangle lower left,28,143,0,12,6,2
+EOS-01,THRU rectangle lower left,50,143,0,12,6,2
+EOS-01,THRU rectangle lower left,72,143,0,12,6,2
+EOS-01,THRU rectangle lower left,94,143,0,12,6,2
+EOS-01,THRU rectangle lower left,116,143,0,12,6,2
+EOS-01,THRU rectangle lower left,138,143,0,12,6,2
+EOS-01,THRU rectangle lower left,160,143,0,12,6,2
+EOS-01,THRU rectangle lower left,182,143,0,12,6,2
+EOS-01,THRU rectangle lower left,204,143,0,12,6,2
+EOS-01,THRU rectangle lower left,226,143,0,12,6,2
+EOS-01,THRU rectangle lower left,248,143,0,12,6,2
+EOS-01,THRU rectangle lower left,270,143,0,12,6,2
+EOS-01,THRU rectangle lower left,292,143,0,12,6,2
+EOS-01,THRU rectangle lower left,314,143,0,12,6,2
+EOS-01,THRU rectangle lower left,336,143,0,12,6,2
+EOS-01,THRU rectangle lower left,358,143,0,12,6,2
+EOS-01,THRU rectangle lower left,380,143,0,12,6,2
+EOS-01,THRU rectangle lower left,402,143,0,12,6,2
+EOS-01,THRU rectangle lower left,424,143,0,12,6,2
+EOS-01,THRU circle centre,55,322,0,5.5
+EOS-01,THRU circle centre,55,442,0,5.5
+EOS-01,THRU circle centre,415,322,0,5.5
+EOS-01,THRU circle centre,415,442,0,5.5
+EOS-01,THRU circle centre,40,339,0,4.5
+EOS-01,THRU circle centre,40,425,0,4.5
+EOS-01,THRU circle centre,430,339,0,4.5
+EOS-01,THRU circle centre,430,425,0,4.5
+EOS-01,THRU circle centre,235.0,382.0,0,24.0
+EOS-02,OUTER rectangle lower left,0,0,0,470,470,3
+EOS-02,THRU circle centre,15,24,0,4.5
+EOS-02,THRU circle centre,15,174,0,4.5
+EOS-02,THRU circle centre,15,277,0,4.5
+EOS-02,THRU circle centre,15,446,0,4.5
+EOS-02,THRU circle centre,455,24,0,4.5
+EOS-02,THRU circle centre,455,174,0,4.5
+EOS-02,THRU circle centre,455,277,0,4.5
+EOS-02,THRU circle centre,455,446,0,4.5
+EOS-02,THRU rectangle lower left,30,108,0,8,32,3
+EOS-02,THRU rectangle lower left,30,226,0,8,32,3
+EOS-02,THRU rectangle lower left,30,343,0,8,32,3
+EOS-02,THRU rectangle lower left,52,108,0,8,32,3
+EOS-02,THRU rectangle lower left,52,226,0,8,32,3
+EOS-02,THRU rectangle lower left,52,343,0,8,32,3
+EOS-02,THRU rectangle lower left,74,108,0,8,32,3
+EOS-02,THRU rectangle lower left,74,226,0,8,32,3
+EOS-02,THRU rectangle lower left,74,343,0,8,32,3
+EOS-02,THRU rectangle lower left,96,108,0,8,32,3
+EOS-02,THRU rectangle lower left,96,226,0,8,32,3
+EOS-02,THRU rectangle lower left,96,343,0,8,32,3
+EOS-02,THRU rectangle lower left,118,108,0,8,32,3
+EOS-02,THRU rectangle lower left,118,226,0,8,32,3
+EOS-02,THRU rectangle lower left,118,343,0,8,32,3
+EOS-02,THRU rectangle lower left,140,108,0,8,32,3
+EOS-02,THRU rectangle lower left,140,226,0,8,32,3
+EOS-02,THRU rectangle lower left,140,343,0,8,32,3
+EOS-02,THRU rectangle lower left,162,108,0,8,32,3
+EOS-02,THRU rectangle lower left,162,226,0,8,32,3
+EOS-02,THRU rectangle lower left,162,343,0,8,32,3
+EOS-02,THRU rectangle lower left,184,108,0,8,32,3
+EOS-02,THRU rectangle lower left,184,226,0,8,32,3
+EOS-02,THRU rectangle lower left,184,343,0,8,32,3
+EOS-02,THRU rectangle lower left,206,108,0,8,32,3
+EOS-02,THRU rectangle lower left,206,226,0,8,32,3
+EOS-02,THRU rectangle lower left,206,343,0,8,32,3
+EOS-02,THRU rectangle lower left,228,108,0,8,32,3
+EOS-02,THRU rectangle lower left,228,226,0,8,32,3
+EOS-02,THRU rectangle lower left,228,343,0,8,32,3
+EOS-02,THRU rectangle lower left,250,108,0,8,32,3
+EOS-02,THRU rectangle lower left,250,226,0,8,32,3
+EOS-02,THRU rectangle lower left,250,343,0,8,32,3
+EOS-02,THRU rectangle lower left,272,108,0,8,32,3
+EOS-02,THRU rectangle lower left,272,226,0,8,32,3
+EOS-02,THRU rectangle lower left,272,343,0,8,32,3
+EOS-02,THRU rectangle lower left,294,108,0,8,32,3
+EOS-02,THRU rectangle lower left,294,226,0,8,32,3
+EOS-02,THRU rectangle lower left,294,343,0,8,32,3
+EOS-02,THRU rectangle lower left,316,108,0,8,32,3
+EOS-02,THRU rectangle lower left,316,226,0,8,32,3
+EOS-02,THRU rectangle lower left,316,343,0,8,32,3
+EOS-02,THRU rectangle lower left,338,108,0,8,32,3
+EOS-02,THRU rectangle lower left,338,226,0,8,32,3
+EOS-02,THRU rectangle lower left,338,343,0,8,32,3
+EOS-02,THRU rectangle lower left,360,108,0,8,32,3
+EOS-02,THRU rectangle lower left,360,226,0,8,32,3
+EOS-02,THRU rectangle lower left,360,343,0,8,32,3
+EOS-02,THRU rectangle lower left,382,108,0,8,32,3
+EOS-02,THRU rectangle lower left,382,226,0,8,32,3
+EOS-02,THRU rectangle lower left,382,343,0,8,32,3
+EOS-02,THRU rectangle lower left,404,108,0,8,32,3
+EOS-02,THRU rectangle lower left,404,226,0,8,32,3
+EOS-02,THRU rectangle lower left,404,343,0,8,32,3
+EOS-02,THRU rectangle lower left,426,108,0,8,32,3
+EOS-02,THRU rectangle lower left,426,226,0,8,32,3
+EOS-02,THRU rectangle lower left,426,343,0,8,32,3
+EOS-03,OUTER rectangle lower left,0,0,0,454,95,0
+EOS-03,THRU circle centre,309,73,0,5.5
+EOS-03,THRU circle centre,309,87,0,5.5
+EOS-03,THRU circle centre,429,73,0,5.5
+EOS-03,THRU circle centre,429,87,0,5.5
+EOS-03,THRU circle centre,36,47.5,0,3.3
+EOS-03,THRU circle centre,227,47.5,0,3.3
+EOS-03,THRU circle centre,418,47.5,0,3.3
+EOS-03,blind pilot,11,0,7,3.3,,,"(0, 1, 0)",13
+EOS-03,blind pilot,11,95,7,3.3,,,"(0, -1, 0)",13
+EOS-03,blind pilot,161,0,7,3.3,,,"(0, 1, 0)",13
+EOS-03,blind pilot,161,95,7,3.3,,,"(0, -1, 0)",13
+EOS-03,blind pilot,264,0,7,3.3,,,"(0, 1, 0)",13
+EOS-03,blind pilot,264,95,7,3.3,,,"(0, -1, 0)",13
+EOS-03,blind pilot,433,0,7,3.3,,,"(0, 1, 0)",13
+EOS-03,blind pilot,433,95,7,3.3,,,"(0, -1, 0)",13
+EOS-03,blind pilot,0,17,7,3.3,,,"(1, 0, 0)",13
+EOS-03,blind pilot,454,17,7,3.3,,,"(-1, 0, 0)",13
+EOS-03,blind pilot,0,78,7,3.3,,,"(1, 0, 0)",13
+EOS-03,blind pilot,454,78,7,3.3,,,"(-1, 0, 0)",13
+EOS-04,OUTER rectangle lower left,0,0,0,426,25,0
+EOS-04,THRU circle centre,33,12.5,0,4.2
+EOS-04,THRU circle centre,393,12.5,0,4.2
+EOS-04,blind pilot,0,12.5,8,4.2,,,"(1, 0, 0)",17
+EOS-04,blind pilot,0,12.5,22,4.2,,,"(1, 0, 0)",17
+EOS-04,blind pilot,426,12.5,8,4.2,,,"(-1, 0, 0)",17
+EOS-04,blind pilot,426,12.5,22,4.2,,,"(-1, 0, 0)",17
+EOS-05,OUTER rectangle lower left,0,0,0,470,95,0
+EOS-05,THRU circle centre,15,17,0,4.5
+EOS-05,THRU circle centre,15,78,0,4.5
+EOS-05,THRU circle centre,455,17,0,4.5
+EOS-05,THRU circle centre,455,78,0,4.5
+EOS-05,THRU circle centre,235.0,18,0,7.2
+EOS-05,THRU circle centre,21,21,0,2.5
+EOS-05,THRU circle centre,21,74,0,2.5
+EOS-05,THRU circle centre,164,21,0,2.5
+EOS-05,THRU circle centre,164,74,0,2.5
+EOS-05,THRU circle centre,306,21,0,2.5
+EOS-05,THRU circle centre,306,74,0,2.5
+EOS-05,THRU circle centre,449,21,0,2.5
+EOS-05,THRU circle centre,449,74,0,2.5
+EOS-05,THRU rectangle lower left,200.0,34.5,0,70,26,3
+EOS-05,THRU circle centre,195.0,30.5,0,3.4
+EOS-05,THRU circle centre,195.0,64.5,0,3.4
+EOS-05,THRU circle centre,275.0,30.5,0,3.4
+EOS-05,THRU circle centre,275.0,64.5,0,3.4
+EOS-06,OUTER rectangle lower left,0,0,0,470,95,0
+EOS-06,THRU circle centre,15,17,0,4.5
+EOS-06,THRU circle centre,15,78,0,4.5
+EOS-06,THRU circle centre,455,17,0,4.5
+EOS-06,THRU circle centre,455,78,0,4.5
+EOS-07,OUTER rectangle lower left,0,0,0,470,470,6
+EOS-07,THRU circle centre,15,24,0,4.5
+EOS-07,THRU circle centre,15,174,0,4.5
+EOS-07,THRU circle centre,15,277,0,4.5
+EOS-07,THRU circle centre,15,446,0,4.5
+EOS-07,THRU circle centre,455,24,0,4.5
+EOS-07,THRU circle centre,455,174,0,4.5
+EOS-07,THRU circle centre,455,277,0,4.5
+EOS-07,THRU circle centre,455,446,0,4.5
+EOS-07,THRU circle centre,103,80,0,68.0
+EOS-07,THRU circle centre,103,212,0,68.0
+EOS-07,THRU circle centre,367,80,0,68.0
+EOS-07,THRU circle centre,367,212,0,68.0
+EOS-07,THRU rectangle lower left,28,143,0,12,6,2
+EOS-07,THRU rectangle lower left,50,143,0,12,6,2
+EOS-07,THRU rectangle lower left,72,143,0,12,6,2
+EOS-07,THRU rectangle lower left,94,143,0,12,6,2
+EOS-07,THRU rectangle lower left,116,143,0,12,6,2
+EOS-07,THRU rectangle lower left,138,143,0,12,6,2
+EOS-07,THRU rectangle lower left,160,143,0,12,6,2
+EOS-07,THRU rectangle lower left,182,143,0,12,6,2
+EOS-07,THRU rectangle lower left,204,143,0,12,6,2
+EOS-07,THRU rectangle lower left,226,143,0,12,6,2
+EOS-07,THRU rectangle lower left,248,143,0,12,6,2
+EOS-07,THRU rectangle lower left,270,143,0,12,6,2
+EOS-07,THRU rectangle lower left,292,143,0,12,6,2
+EOS-07,THRU rectangle lower left,314,143,0,12,6,2
+EOS-07,THRU rectangle lower left,336,143,0,12,6,2
+EOS-07,THRU rectangle lower left,358,143,0,12,6,2
+EOS-07,THRU rectangle lower left,380,143,0,12,6,2
+EOS-07,THRU rectangle lower left,402,143,0,12,6,2
+EOS-07,THRU rectangle lower left,424,143,0,12,6,2
+EOS-07,THRU rectangle lower left,27,303,0,416,158,2
+EOS-08,OUTER circle centre,0,0,0,66
+EOS-08,THRU circle centre,0,29,0,3.4
+EOS-08,THRU circle centre,-25.115,-14.5,0,3.4
+EOS-08,THRU circle centre,25.115,-14.5,0,3.4
+EOS-09,OUTER rectangle lower left,0,0,0,410,152,0
+EOS-10,OUTER rectangle lower left,0,0,0,410,134,0
+EOS-11,OUTER rectangle lower left,0,0,0,148,134,0
+EOS-11,THRU rectangle lower left,14.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,14.5,103,0,5,19,2
+EOS-11,THRU rectangle lower left,26.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,26.5,103,0,5,19,2
+EOS-11,THRU rectangle lower left,38.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,38.5,103,0,5,19,2
+EOS-11,THRU rectangle lower left,50.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,50.5,103,0,5,19,2
+EOS-11,THRU rectangle lower left,62.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,62.5,103,0,5,19,2
+EOS-11,THRU rectangle lower left,74.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,74.5,103,0,5,19,2
+EOS-11,THRU rectangle lower left,86.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,86.5,103,0,5,19,2
+EOS-11,THRU rectangle lower left,98.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,98.5,103,0,5,19,2
+EOS-11,THRU rectangle lower left,110.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,110.5,103,0,5,19,2
+EOS-11,THRU rectangle lower left,122.5,12,0,5,19,2
+EOS-11,THRU rectangle lower left,122.5,103,0,5,19,2
+EOS-12,OUTER rectangle lower left,0,0,0,16,20,0
+EOS-12,THRU circle centre,8,10,0,3.3
+EOS-14,OUTER rectangle lower left,0,0,0,90,44,2
+EOS-14,THRU circle centre,5,5,0,2.5
+EOS-14,THRU circle centre,5,39,0,2.5
+EOS-14,THRU circle centre,85,5,0,2.5
+EOS-14,THRU circle centre,85,39,0,2.5
+EOS-15,OUTER rectangle lower left,0,0,0,24,24,3
+EOS-16,OUTER circle centre,0,0,0,28
+EOS-16,blind pilot,0,0,0,6,,,"(0, 0, 1)",14
+EOS-16,blind pilot,0,-14,7,2.5,,,"(0, 1, 0)",14
+EOS-17,OUTER rectangle lower left,0,0,0,155,65,3
+EOS-17,THRU circle centre,6,6,0,3.4
+EOS-17,THRU circle centre,6,59,0,3.4
+EOS-17,THRU circle centre,149,6,0,3.4
+EOS-17,THRU circle centre,149,59,0,3.4
+EOS-17,THRU rectangle lower left,14,8,0,127,3,1
+EOS-17,THRU rectangle lower left,14,15,0,127,3,1
+EOS-17,THRU rectangle lower left,14,22,0,127,3,1
+EOS-17,THRU rectangle lower left,14,29,0,127,3,1
+EOS-17,THRU rectangle lower left,14,36,0,127,3,1
+EOS-17,THRU rectangle lower left,14,43,0,127,3,1
+EOS-17,THRU rectangle lower left,14,50,0,127,3,1
+EOS-17,THRU rectangle lower left,14,57,0,127,3,1
+EOS-19,OUTER rectangle lower left,0,0,0,454,95,3
+EOS-19,THRU circle centre,309,73,0,12.0
+EOS-19,THRU circle centre,309,87,0,12.0
+EOS-19,THRU circle centre,429,73,0,12.0
+EOS-19,THRU circle centre,429,87,0,12.0
+EOS-19,THRU circle centre,36,47.5,0,4.5
+EOS-19,THRU circle centre,227,47.5,0,4.5
+EOS-19,THRU circle centre,418,47.5,0,4.5
+EOS-20,OUTER rectangle lower left,0,0,0,454,95,3
+EOS-20,THRU circle centre,309,73,0,12.0
+EOS-20,THRU circle centre,309,87,0,12.0
+EOS-20,THRU circle centre,429,73,0,12.0
+EOS-20,THRU circle centre,429,87,0,12.0
+EOS-20,THRU circle centre,36,47.5,0,4.5
+EOS-20,THRU circle centre,227,47.5,0,4.5
+EOS-20,THRU circle centre,418,47.5,0,4.5
+EOS-21,OUTER rectangle lower left,0,0,0,370,144,3
+EOS-21,THRU circle centre,5,12,0,5.5
+EOS-21,THRU circle centre,5,132,0,5.5
+EOS-21,THRU circle centre,365,12,0,5.5
+EOS-21,THRU circle centre,365,132,0,5.5
+EOS-21,THRU circle centre,185.0,72.0,0,24.0
+EOS-21,THRU rectangle lower left,42.0,25.75,0,64,6.5,3
+EOS-21,THRU rectangle lower left,42.0,111.75,0,64,6.5,3
+EOS-21,THRU rectangle lower left,153.0,25.75,0,64,6.5,3
+EOS-21,THRU rectangle lower left,153.0,111.75,0,64,6.5,3
+EOS-21,THRU rectangle lower left,264.0,25.75,0,64,6.5,3
+EOS-21,THRU rectangle lower left,264.0,111.75,0,64,6.5,3
+EOS-22,OUTER rectangle lower left,0,0,0,370,18,0
+EOS-22,THRU circle centre,5,9,0,5.5
+EOS-22,THRU circle centre,365,9,0,5.5

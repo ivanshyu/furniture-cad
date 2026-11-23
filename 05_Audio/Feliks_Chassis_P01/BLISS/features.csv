@@ -1,0 +1,300 @@
+﻿part,type,X,Y,Z,size / width,height,corner R,drill axis XYZ,pilot depth
+BLISS-01,OUTER rectangle lower left,0,0,0,470,470,3
+BLISS-01,THRU circle centre,7,24,0,4.5
+BLISS-01,THRU circle centre,7,174,0,4.5
+BLISS-01,THRU circle centre,7,277,0,4.5
+BLISS-01,THRU circle centre,7,446,0,4.5
+BLISS-01,THRU circle centre,463,24,0,4.5
+BLISS-01,THRU circle centre,463,174,0,4.5
+BLISS-01,THRU circle centre,463,277,0,4.5
+BLISS-01,THRU circle centre,463,446,0,4.5
+BLISS-01,THRU circle centre,44.0,80,0,50.0
+BLISS-01,THRU circle centre,44.0,212,0,50.0
+BLISS-01,THRU circle centre,120.4,80,0,50.0
+BLISS-01,THRU circle centre,120.4,212,0,50.0
+BLISS-01,THRU circle centre,196.8,80,0,50.0
+BLISS-01,THRU circle centre,196.8,212,0,50.0
+BLISS-01,THRU circle centre,273.2,80,0,50.0
+BLISS-01,THRU circle centre,273.2,212,0,50.0
+BLISS-01,THRU circle centre,349.6,80,0,50.0
+BLISS-01,THRU circle centre,349.6,212,0,50.0
+BLISS-01,THRU circle centre,426.0,80,0,50.0
+BLISS-01,THRU circle centre,426.0,212,0,50.0
+BLISS-01,THRU circle centre,44.0,109,0,2.5
+BLISS-01,THRU circle centre,18.885,65.5,0,2.5
+BLISS-01,THRU circle centre,69.115,65.5,0,2.5
+BLISS-01,THRU circle centre,44.0,241,0,2.5
+BLISS-01,THRU circle centre,18.885,197.5,0,2.5
+BLISS-01,THRU circle centre,69.115,197.5,0,2.5
+BLISS-01,THRU circle centre,120.4,109,0,2.5
+BLISS-01,THRU circle centre,95.28500000000001,65.5,0,2.5
+BLISS-01,THRU circle centre,145.51500000000001,65.5,0,2.5
+BLISS-01,THRU circle centre,120.4,241,0,2.5
+BLISS-01,THRU circle centre,95.28500000000001,197.5,0,2.5
+BLISS-01,THRU circle centre,145.51500000000001,197.5,0,2.5
+BLISS-01,THRU circle centre,196.8,109,0,2.5
+BLISS-01,THRU circle centre,171.685,65.5,0,2.5
+BLISS-01,THRU circle centre,221.91500000000002,65.5,0,2.5
+BLISS-01,THRU circle centre,196.8,241,0,2.5
+BLISS-01,THRU circle centre,171.685,197.5,0,2.5
+BLISS-01,THRU circle centre,221.91500000000002,197.5,0,2.5
+BLISS-01,THRU circle centre,273.2,109,0,2.5
+BLISS-01,THRU circle centre,248.08499999999998,65.5,0,2.5
+BLISS-01,THRU circle centre,298.315,65.5,0,2.5
+BLISS-01,THRU circle centre,273.2,241,0,2.5
+BLISS-01,THRU circle centre,248.08499999999998,197.5,0,2.5
+BLISS-01,THRU circle centre,298.315,197.5,0,2.5
+BLISS-01,THRU circle centre,349.6,109,0,2.5
+BLISS-01,THRU circle centre,324.485,65.5,0,2.5
+BLISS-01,THRU circle centre,374.71500000000003,65.5,0,2.5
+BLISS-01,THRU circle centre,349.6,241,0,2.5
+BLISS-01,THRU circle centre,324.485,197.5,0,2.5
+BLISS-01,THRU circle centre,374.71500000000003,197.5,0,2.5
+BLISS-01,THRU circle centre,426.0,109,0,2.5
+BLISS-01,THRU circle centre,400.885,65.5,0,2.5
+BLISS-01,THRU circle centre,451.115,65.5,0,2.5
+BLISS-01,THRU circle centre,426.0,241,0,2.5
+BLISS-01,THRU circle centre,400.885,197.5,0,2.5
+BLISS-01,THRU circle centre,451.115,197.5,0,2.5
+BLISS-01,THRU rectangle lower left,28,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,50,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,72,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,94,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,116,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,138,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,160,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,182,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,204,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,226,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,248,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,270,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,292,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,314,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,336,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,358,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,380,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,402,143,0,12,6,2
+BLISS-01,THRU rectangle lower left,424,143,0,12,6,2
+BLISS-01,THRU circle centre,55,322,0,5.5
+BLISS-01,THRU circle centre,55,442,0,5.5
+BLISS-01,THRU circle centre,415,322,0,5.5
+BLISS-01,THRU circle centre,415,442,0,5.5
+BLISS-01,THRU circle centre,40,339,0,4.5
+BLISS-01,THRU circle centre,40,425,0,4.5
+BLISS-01,THRU circle centre,430,339,0,4.5
+BLISS-01,THRU circle centre,430,425,0,4.5
+BLISS-01,THRU circle centre,235.0,382.0,0,24.0
+BLISS-02,OUTER rectangle lower left,0,0,0,470,470,3
+BLISS-02,THRU circle centre,7,24,0,4.5
+BLISS-02,THRU circle centre,7,174,0,4.5
+BLISS-02,THRU circle centre,7,277,0,4.5
+BLISS-02,THRU circle centre,7,446,0,4.5
+BLISS-02,THRU circle centre,463,24,0,4.5
+BLISS-02,THRU circle centre,463,174,0,4.5
+BLISS-02,THRU circle centre,463,277,0,4.5
+BLISS-02,THRU circle centre,463,446,0,4.5
+BLISS-02,THRU rectangle lower left,30,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,30,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,30,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,52,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,52,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,52,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,74,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,74,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,74,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,96,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,96,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,96,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,118,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,118,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,118,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,140,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,140,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,140,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,162,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,162,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,162,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,184,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,184,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,184,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,206,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,206,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,206,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,228,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,228,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,228,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,250,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,250,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,250,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,272,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,272,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,272,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,294,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,294,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,294,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,316,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,316,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,316,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,338,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,338,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,338,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,360,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,360,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,360,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,382,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,382,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,382,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,404,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,404,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,404,343,0,8,32,3
+BLISS-02,THRU rectangle lower left,426,108,0,8,32,3
+BLISS-02,THRU rectangle lower left,426,226,0,8,32,3
+BLISS-02,THRU rectangle lower left,426,343,0,8,32,3
+BLISS-03,OUTER rectangle lower left,0,0,0,454,90,0
+BLISS-03,THRU circle centre,309,68,0,5.5
+BLISS-03,THRU circle centre,309,82,0,5.5
+BLISS-03,THRU circle centre,429,68,0,5.5
+BLISS-03,THRU circle centre,429,82,0,5.5
+BLISS-03,blind pilot,11,0,7,3.3,,,"(0, 1, 0)",13
+BLISS-03,blind pilot,11,90,7,3.3,,,"(0, -1, 0)",13
+BLISS-03,blind pilot,161,0,7,3.3,,,"(0, 1, 0)",13
+BLISS-03,blind pilot,161,90,7,3.3,,,"(0, -1, 0)",13
+BLISS-03,blind pilot,264,0,7,3.3,,,"(0, 1, 0)",13
+BLISS-03,blind pilot,264,90,7,3.3,,,"(0, -1, 0)",13
+BLISS-03,blind pilot,433,0,7,3.3,,,"(0, 1, 0)",13
+BLISS-03,blind pilot,433,90,7,3.3,,,"(0, -1, 0)",13
+BLISS-03,blind pilot,0,17,7,3.3,,,"(1, 0, 0)",13
+BLISS-03,blind pilot,454,17,7,3.3,,,"(-1, 0, 0)",13
+BLISS-03,blind pilot,0,73,7,3.3,,,"(1, 0, 0)",13
+BLISS-03,blind pilot,454,73,7,3.3,,,"(-1, 0, 0)",13
+BLISS-04,OUTER rectangle lower left,0,0,0,442,25,0
+BLISS-04,THRU circle centre,41,12.5,0,4.2
+BLISS-04,THRU circle centre,401,12.5,0,4.2
+BLISS-04,blind pilot,0,12.5,8,4.2,,,"(1, 0, 0)",17
+BLISS-04,blind pilot,0,12.5,22,4.2,,,"(1, 0, 0)",17
+BLISS-04,blind pilot,442,12.5,8,4.2,,,"(-1, 0, 0)",17
+BLISS-04,blind pilot,442,12.5,22,4.2,,,"(-1, 0, 0)",17
+BLISS-05,OUTER rectangle lower left,0,0,0,470,90,0
+BLISS-05,THRU circle centre,7,17,0,4.5
+BLISS-05,THRU circle centre,7,73,0,4.5
+BLISS-05,THRU circle centre,463,17,0,4.5
+BLISS-05,THRU circle centre,463,73,0,4.5
+BLISS-05,THRU circle centre,108,45.0,0,7.2
+BLISS-05,THRU circle centre,362,45.0,0,7.2
+BLISS-05,THRU circle centre,184.5,24,0,2.5
+BLISS-05,THRU circle centre,184.5,72,0,2.5
+BLISS-05,THRU circle centre,285.5,24,0,2.5
+BLISS-05,THRU circle centre,285.5,72,0,2.5
+BLISS-05,THRU circle centre,28,6,0,3.5
+BLISS-05,THRU circle centre,235.0,6,0,3.5
+BLISS-05,THRU circle centre,442,6,0,3.5
+BLISS-06,OUTER rectangle lower left,0,0,0,470,90,0
+BLISS-06,THRU circle centre,7,17,0,4.5
+BLISS-06,THRU circle centre,7,73,0,4.5
+BLISS-06,THRU circle centre,463,17,0,4.5
+BLISS-06,THRU circle centre,463,73,0,4.5
+BLISS-07,OUTER rectangle lower left,0,0,0,470,470,6
+BLISS-07,THRU circle centre,7,24,0,4.5
+BLISS-07,THRU circle centre,7,174,0,4.5
+BLISS-07,THRU circle centre,7,277,0,4.5
+BLISS-07,THRU circle centre,7,446,0,4.5
+BLISS-07,THRU circle centre,463,24,0,4.5
+BLISS-07,THRU circle centre,463,174,0,4.5
+BLISS-07,THRU circle centre,463,277,0,4.5
+BLISS-07,THRU circle centre,463,446,0,4.5
+BLISS-07,THRU circle centre,44.0,80,0,68.0
+BLISS-07,THRU circle centre,44.0,212,0,68.0
+BLISS-07,THRU circle centre,120.4,80,0,68.0
+BLISS-07,THRU circle centre,120.4,212,0,68.0
+BLISS-07,THRU circle centre,196.8,80,0,68.0
+BLISS-07,THRU circle centre,196.8,212,0,68.0
+BLISS-07,THRU circle centre,273.2,80,0,68.0
+BLISS-07,THRU circle centre,273.2,212,0,68.0
+BLISS-07,THRU circle centre,349.6,80,0,68.0
+BLISS-07,THRU circle centre,349.6,212,0,68.0
+BLISS-07,THRU circle centre,426.0,80,0,68.0
+BLISS-07,THRU circle centre,426.0,212,0,68.0
+BLISS-07,THRU rectangle lower left,28,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,50,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,72,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,94,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,116,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,138,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,160,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,182,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,204,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,226,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,248,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,270,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,292,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,314,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,336,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,358,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,380,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,402,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,424,143,0,12,6,2
+BLISS-07,THRU rectangle lower left,27,303,0,416,158,2
+BLISS-08,OUTER circle centre,0,0,0,66
+BLISS-08,THRU circle centre,0,29,0,3.4
+BLISS-08,THRU circle centre,-25.115,-14.5,0,3.4
+BLISS-08,THRU circle centre,25.115,-14.5,0,3.4
+BLISS-09,OUTER rectangle lower left,0,0,0,410,152,0
+BLISS-10,OUTER rectangle lower left,0,0,0,410,159,0
+BLISS-11,OUTER rectangle lower left,0,0,0,148,159,0
+BLISS-11,THRU rectangle lower left,14.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,14.5,128,0,5,19,2
+BLISS-11,THRU rectangle lower left,26.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,26.5,128,0,5,19,2
+BLISS-11,THRU rectangle lower left,38.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,38.5,128,0,5,19,2
+BLISS-11,THRU rectangle lower left,50.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,50.5,128,0,5,19,2
+BLISS-11,THRU rectangle lower left,62.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,62.5,128,0,5,19,2
+BLISS-11,THRU rectangle lower left,74.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,74.5,128,0,5,19,2
+BLISS-11,THRU rectangle lower left,86.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,86.5,128,0,5,19,2
+BLISS-11,THRU rectangle lower left,98.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,98.5,128,0,5,19,2
+BLISS-11,THRU rectangle lower left,110.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,110.5,128,0,5,19,2
+BLISS-11,THRU rectangle lower left,122.5,12,0,5,19,2
+BLISS-11,THRU rectangle lower left,122.5,128,0,5,19,2
+BLISS-12,OUTER rectangle lower left,0,0,0,16,20,0
+BLISS-12,THRU circle centre,8,10,0,3.3
+BLISS-13,OUTER rectangle lower left,0,0,0,470,12,3
+BLISS-13,blind pilot,28,6.0,0,2,,,"(0, 0, 1)",7
+BLISS-13,blind pilot,235.0,6.0,0,2,,,"(0, 0, 1)",7
+BLISS-13,blind pilot,442,6.0,0,2,,,"(0, 0, 1)",7
+BLISS-15,OUTER rectangle lower left,0,0,0,24,24,3
+BLISS-16,OUTER circle centre,0,0,0,52
+BLISS-16,blind pilot,0,0,0,6,,,"(0, 0, 1)",14
+BLISS-16,blind pilot,0,-26,7,2.5,,,"(0, 1, 0)",26
+BLISS-17,OUTER rectangle lower left,0,0,0,113,60,3
+BLISS-17,THRU circle centre,6,6,0,3.4
+BLISS-17,THRU circle centre,6,54,0,3.4
+BLISS-17,THRU circle centre,107,6,0,3.4
+BLISS-17,THRU circle centre,107,54,0,3.4
+BLISS-17,THRU rectangle lower left,14,8,0,85,3,1
+BLISS-17,THRU rectangle lower left,14,15,0,85,3,1
+BLISS-17,THRU rectangle lower left,14,22,0,85,3,1
+BLISS-17,THRU rectangle lower left,14,29,0,85,3,1
+BLISS-17,THRU rectangle lower left,14,36,0,85,3,1
+BLISS-17,THRU rectangle lower left,14,43,0,85,3,1
+BLISS-17,THRU rectangle lower left,14,50,0,85,3,1
+BLISS-21,OUTER rectangle lower left,0,0,0,370,144,3
+BLISS-21,THRU circle centre,5,12,0,5.5
+BLISS-21,THRU circle centre,5,132,0,5.5
+BLISS-21,THRU circle centre,365,12,0,5.5
+BLISS-21,THRU circle centre,365,132,0,5.5
+BLISS-21,THRU circle centre,185.0,72.0,0,24.0
+BLISS-21,THRU rectangle lower left,42.0,25.75,0,64,6.5,3
+BLISS-21,THRU rectangle lower left,42.0,111.75,0,64,6.5,3
+BLISS-21,THRU rectangle lower left,153.0,25.75,0,64,6.5,3
+BLISS-21,THRU rectangle lower left,153.0,111.75,0,64,6.5,3
+BLISS-21,THRU rectangle lower left,264.0,25.75,0,64,6.5,3
+BLISS-21,THRU rectangle lower left,264.0,111.75,0,64,6.5,3
+BLISS-22,OUTER rectangle lower left,0,0,0,370,18,0
+BLISS-22,THRU circle centre,5,9,0,5.5
+BLISS-22,THRU circle centre,365,9,0,5.5

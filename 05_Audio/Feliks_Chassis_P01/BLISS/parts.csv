@@ -1,0 +1,19 @@
+﻿Part,description,qty,material,stock X,stock Y,thickness,operations
+BLISS-01,Load deck,1,6061-T6,470,470,6,Tap all D2.50 pilots M3 x 0.5 THRU. Other circles THRU as drawn. D24 rear feedthrough: fit edge protection matched to the final wiring harness.
+BLISS-02,Removable floor,1,6061-T6,470,470,3,
+BLISS-03,Longitudinal side rail,2,6061-T6,454,90,14,"All edge pilots D3.3 x 13 deep, tap M4 x 0.7 full thread 10 min. D5.5 THRU: countersink both faces D10.4 x 90 deg. EOS broad face D3.3: tap M4 THRU."
+BLISS-04,Transformer crossbeam,2,6061-T6,442,25,30,"Broad-face D4.2: tap M5 x 0.8 THRU. End pilots D4.2 x 17, tap M5 full thread 14 min."
+BLISS-05,Service front panel,1,6061-T6,470,90,3,D7.2 shaft bushing interface. D2.5 holes tap M3 THRU. Complete I/O for selected parts. D4.5 rail screws: countersink D8.4 x 90 deg on outer face (local Z=3).
+BLISS-06,Rear I-O blank,1,6061-T6,470,90,3,D4.5: countersink D8.4 x 90 deg on outside (local Z=0).
+BLISS-07,Upper wood escutcheon,1,Walnut-faced birch ply,470,470,12,Face grain along X. Seal all cut edges. Large rear aperture clears welded hood.
+BLISS-08,Socket adapter blank,12,6061-T6,66,66,3,Centre bore reserved for selected tube socket; use actual maker drill template. Keep fastener lands and bolt circle intact. Origin at disc centre.
+BLISS-09,Hood roof,1,DC01 steel,410,152,2,
+BLISS-10,Hood end wall,2,DC01 steel,410,159,2,
+BLISS-11,Hood side wall,2,DC01 steel,148,159,2,
+BLISS-12,Hood weld lug,4,DC01 steel,16,20,6,Tap M4 x 0.7 THRU after welding. Lug underside flush with hood underside.
+BLISS-13,Front wood band,1,Walnut-faced birch ply,470,12,10,Inside face: pilot D2 x 7 deep at listed points. Fit from rear of front panel.
+BLISS-15,Bonded foot pad,4,Neoprene 70 Shore A,24,24,10,Bond on cleaned floor with neoprene-to-metal contact adhesive per supplier TDS.
+BLISS-16,Turned control knob,2,6061-T6,52,52,18,Ream blind axial bore D6 H7 x 14 deep from rear. Radial pilot D2.5: tap M3 to bore. M3 x 4 cup-point grub screw on shaft flat. Shaft fit requires selected control.
+BLISS-17,Removable slotted face trim,1,6061-T6,113,60,5,Mill slots THRU. Mount to tapped front panel with four M3 screws.
+BLISS-21,Transformer mounting tray,1,6061-T6,370,144,6,Six adjustable M5 mounting slots. Install component bolts before fastening tray. Use large OD washers. Maintain minimum 3 mm clearance under bolt heads.
+BLISS-22,Tray bearing strip,2,6061-T6,370,18,10,"Place directly above beam centreline. M5 x 35 passes tray, strip and deck."
