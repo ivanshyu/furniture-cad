@@ -34,11 +34,19 @@ low=stock(0,39).cut(box(24,16,-2,282,300,50,4))
 for is_top in (True,False):
     s=top if is_top else low
     cut=rounded_profile(old.valley(100 if is_top else 0,is_top),-1,198 if is_top else 333,1.6)
-    s=s.cut(cut,bore_y(165,-1,49.5,38.5,10),bore_y(165,9,49.5,36,12))
+    s=s.cut(cut)
+    if is_top:
+        # E03: shallow open-bottom stepped rebate with a timber back, not a long tunnel.
+        # Depths measured from the front face Y=0; profile dimensions are trial estimates.
+        s=s.cut(bore_y(165,-1,49.5,36.5,3.5),bore_y(165,2.5,49.5,34.5,3))
+    else:
+        s=s.cut(bore_y(165,-1,49.5,38.5,10),bore_y(165,9,49.5,36,12))
     if is_top:top=s
     else:low=s
 for x,y in old.SOCKETS:top=top.cut(drill(x,y,52,21.5,55),drill(x,y,87,25,4.5))
-for y in (59,101,141):top=top.cut(box(154,y,84,22,34,12,2.5))
+# Factory CNC footage 5:23-5:36: keep two timber webs below the removable insert.
+for y in (59,101,141):
+    top=top.cut(box(154,y,84,22,34,12,2.5))
 top=top.cut(box(135,25,87,60,9,16,3))
 for x in (105,225):top=top.cut(drill(x,35,82,2,22))
 for x,y in upper_front:top=top.cut(relieved_hole(x,y,82,2.75,24,.8 if x>165 else 0,.8))
@@ -105,6 +113,20 @@ for side in (0,1):
 deck=box(30,17,84,270,298,4)
 for x,y in old.SOCKETS:deck=deck.cut(drill(x,y,83,19,7))
 for y in (59,101,141):deck=deck.cut(box(154,y,83,22,34,8,2.5))
+# V01: non-dimensional reference; preserve the four centres and screw lands.
+for x,y in old.SOCKETS:
+    for a in ((0,90,-90) if x<165 else (180,90,-90)):
+        def xy(r,d):
+            t=math.radians(a+d)
+            return (x+r*math.cos(t),y+r*math.sin(t))
+        arc=(cq.Workplane('XY').moveTo(*xy(23,-16)).threePointArc(xy(23,0),xy(23,16))
+             .lineTo(*xy(21.4,16)).threePointArc(xy(21.4,0),xy(21.4,-16)).close()
+             .extrude(6).val().translate((0,0,83)))
+        deck=deck.cut(arc)
+for x in (114,193):
+    for y in (114,120,126):deck=deck.cut(box(x,y,83,23,2,6,.8))
+for x,y in ((96,238),(160,252),(227,238)):
+    deck=deck.cut(box(x,y,83,6,25,6,1.5))
 frontbeam=box(30,23,58,270,24,26)
 for x,y in upper_front:
     deck=deck.cut(drill(x,y,83,2.75,6))
@@ -120,11 +142,15 @@ add('M_rear_crossmember',rear_bar,metal)
 cover=prior['M_service_cover'][0]
 for x,y in itertools.product((39,291),(40,293)):cover=cover.cut(drill(x,y,3,15.4,6))
 add('M_service_cover',cover,metal)
-spine=box(150,0,92,30,196.5,.7)
+spine=box(150,56,92,30,122,.7,1.2)
 for y in (59,101,141):
     for off in (3,10,17,24):spine=spine.cut(box(155,y+off,91,20,2,3,.8))
 # valley inside radius may require slight edge relief at strip. Derive directly against milled wood.
 add('T_centre_spine',spine.cut(top),metal)
+# Independent front bridge; feet contact deck through the existing wood relief.
+bridge=box(141,25.5,96,48,8,3.5,1.5)
+for x in (143,183):bridge=bridge.fuse(box(x,26.5,88,4,6,8.2,1))
+add('T_front_bridge',bridge.cut(top),metal)
 for x in (28,109,207,302):
     for z in (19,80):
         pilot=bore_y(x,320,z,.9,13)
@@ -139,6 +165,18 @@ assert len(face.Solids())==1
 add('F_face',face,metal)
 for n,(s,c) in prior.items():
     if n in parts or n.startswith(('U_insert','U_bolt','L_bolt')) or n in ('T_pin_63','T_pin_267','M_beam_288','F_upper_lip','F_lower_lip'):continue
+    if n=='T_hood':
+        # Only the visible right wall; preserve the roof and outer envelope.
+        for y in (212,240,268):
+            for z in (148,151.5,155):
+                s=s.cut(box(312,y,z,6,20,1.5))
+    if n=='F_dial_bezel':
+        # Upper cheeks follow the front face, rather than a plain circular disk.
+        cheek=old.profile([(125,52),(125,95),(133,97),(144,93),(186,93),
+                           (197,97),(205,95),(205,52)],-5,0)
+        cheek=cheek.cut(bore_y(165,-6,49.5,35,8))
+        s=s.fuse(cheek)
+        for x in (132,198):s=s.cut(bore_y(x,-6,89,1.8,8))
     if n=='R_panel':s=s.cut(top,low)
     if n.startswith('F_'):s=s.cut(low,top)
     if n.startswith('R_recess_trim'):s=s.cut(top,low)
@@ -165,7 +203,7 @@ for n,(s,c) in parts.items():
             if v>.025:errors.append((n,nn,round(v,3)))
     assembly.add(s,name=n,color=cq.Color(*c));prior_list.append((n,s,bb))
 print('interferences',errors,flush=True);assert not errors
-for n in ('W01_UPPER','W02_LOWER'):
+for n in ('W01_UPPER','W02_LOWER','T_centre_spine','T_front_bridge','M_deck','T_hood','F_dial_bezel'):
     cq.exporters.export(parts[n][0],str(HERE/(n+'.step')))
 assembly.export(str(HERE/'ENVY-D04.step'))
 check=cq.importers.importStep(str(HERE/'ENVY-D04.step')).val()

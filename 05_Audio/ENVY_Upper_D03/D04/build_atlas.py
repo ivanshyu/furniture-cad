@@ -16,7 +16,7 @@ parts = {p['name'][4:]: p for p in data if p['name'].startswith('D04/')}
 # pattern | display name | fabrication note | exploded XYZ translation in mm
 spec = '''
 木框與外殼
-W01_UPPER|上木框|全樺木夾板、雙面橡木飾面；內外面與前後端分向 CNC。|0 0 115
+W01_UPPER|上木框|木框中央三個 22 × 34 mm 分窗；保留 8 與 6 mm 橫肋，不得連銑。插片由上方裝入。|0 0 115
 W02_LOWER|下木框|同上木料；底側六個 M5 承重沉座須按浮動方向加工。|0 0 -95
 F_face|前面板|保留旋鈕開口與四處前端介面；選件後核對孔樣。|0 -100 0
 R_panel|後面板|後端介面開孔依實際選件核對。|0 90 0
@@ -32,11 +32,12 @@ M_beam_219|中後段橫梁|依組立位置核對跨距；勿與前、後承重�
 L_ear_.*|底蓋固定耳片|左右各兩片，只支承維修底蓋。|0 0 -140
 REAR_pressure_plate_.*|後承重壓片|鋼壓片 30 × 12 × 4；沉頭需與片面齊平。|0 110 115
 頂部與前面操作件
-T_hood|後方上罩|照片 1 可見分組通風狹縫與罩底白色圓件；現模型未表達，孔樣與固定方式待核。|0 28 234
-T_centre_spine|頂部中央飾條|D04 僅建出開槽薄片；槽道側緣、前端電源符號橫件及接縫待補。|0 0 163
+T_hood|後方上罩|R1 在右罩壁切出三組通風狹縫；白色圓件的用途未定，未納入實體。|0 28 234
+T_centre_spine|後裝中央插片|R1 覆蓋木框三個分窗，四側搭在木面，保留分組開槽；不是整條槽道。|0 0 163
+T_front_bridge|中央前端橫件|R1 獨立橫跨前端木槽，兩腳穿既有木件避位落在頂板；是試配結構，不代表原廠按鍵機構。|0 -12 192
 T_ring_.*|管孔飾環|四個對應上框管孔；不是管座本體。|0 0 175
 T_pin_.*|頂面銀色小柱|D04 以銀色小柱示意；照片 2 木面可見黑色環狀件，是否對應相同位置與功能未定。|0 0 168
-F_dial_bezel|旋鈕外圈|照片 2 的旋鈕上方有帶兩個固定點的黑色前臉；圓形背圈不是這塊前臉的完整輪廓，分件界線待核。|0 -135 0
+F_dial_bezel|旋鈕前飾面與背圈|R1 在背圈上方加入兩肩、中央低緣與兩個固定點孔；合為一件是本案分件假設。|0 -135 0
 F_dial|中央旋鈕|依所選控制器另定軸孔與固定方式。|0 -184 0
 F_index_.*|旋鈕刻度|模型以獨立物件顯示；按一組表面標記處理，不是散件採購數。|0 -140 0
 F_control_51|左外側操作介面|外觀佔位；實際元件、孔樣與規格待選。|0 -135 0
@@ -103,12 +104,13 @@ route('M_side_0 M_side_1 M_front_crossmember M_rear_crossmember M_beam_219','cnc
 route('M_deck','cnc','鋁板 CNC','從平板加工輪廓與孔位，保留與梁及木框的貼合面。')
 route('F_face','cnc','面板 CNC','前面外觀與控制孔需對位；依實際元件完成孔位與表面處理。')
 route('R_panel M_service_cover R_recess_trim_0','sheet','板材切割','薄平件用板料切外形與開孔，去毛邊；不必整片列印或從厚料銑薄。')
-route('T_centre_spine','sheet','待拆件確認｜暫緩下料','照片 2 顯示立體凹槽及前端橫件；目前平片最多代表槽底，不能當完整總成報價。')
+route('T_centre_spine','sheet','後裝插片｜板件打樣，尺寸待核','影片確認中央長插片後裝；可單獨詢板件試樣。側緣與橫件不併入同一片，厚度及固定方式尚未放行。')
 route('T_hood','sheet','鈑金打樣','大面積罩件先確認材料、展開、折彎與接縫；不直接把外觀模型送印。')
 route('L_ear_0_94','sheet','板材切割＋孔加工','小片可排版下料，固定孔依實際底蓋螺絲加工。')
 route('REAR_pressure_plate_62','cnc','鋼板＋CNC 沉頭','保留鋼材與沉頭深度，確保螺頭齊平；不要換成列印鋁。')
 route('F_dial','print','嘉立創鋁 3D 列印｜試樣','適合試握感或不同表面紋理；確認控制軸後留量精加工軸孔。照現有圓形做成品，優先 CNC 車削。')
-route('F_dial_bezel','cnc','CNC 車削','同心外圈宜車削以控制間隙；若只想試外觀，可另詢鋁列印。')
+route('F_dial_bezel','cnc','面銑＋孔加工','上部已不是旋轉對稱件，不能只靠車削完成。可與板件切割＋精修比較。')
+route('T_front_bridge','cnc','單件 CNC／外形試印','小型跨件與插片分開報價；腳座與固定方式先以試件確認。')
 route('T_ring_0','sheet','薄板切環','四片均為 2 mm 薄平環，板料下料再修邊，比為圓環做列印支撐直接。')
 route('T_pin_105','cnc','圓棒車削／切斷','小直徑圓柱以棒材加工；先核對插入端與實際固定方式。')
 route('F_index_0','mark','雷射標刻／印刷','在外圈表面完成整組刻度，不做成 49 個散件。')
@@ -128,10 +130,14 @@ styles="""<style>
 .at-route{display:inline-block;padding:3px 9px;border-radius:5px;font-size:13px;font-weight:700;background:#e9e6dd;color:#493e30}.at-route.cnc{background:#dfebfa;color:#1c4874}.at-route.print{background:#d3ecd9;color:#204b32}.at-route.sheet{background:#f7e5cb;color:#65411a}
 @media(max-width:680px){.at-hero{grid-template-columns:1fr}.at-hero img{max-height:430px;object-fit:contain}}
 </style>"""
-a=styles+f'''<section id="d04-atlas"><div class="at-hero"><div><small>ENVY　/　拆件圖冊　·　D04</small><h1>從完整機箱，到每個零件</h1><p>從本頁「完整組立 · D04」直接拆出，保留模型形狀與顏色。分解圖只移動位置，不改變各件比例。</p><p><b>{len(parts)} 個模型物件</b>，包括 49 道旋鈕刻度；不是 {len(parts)} 件都要下單。</p><div class="at-nav"><a href="#photo-check">兩張實照核對 ↓</a><a href="#at-0">看分件 ↓</a><a href="#d04-viewer">旋轉完整模型</a><a href="D04/ENVY-D04.step">組立 STEP</a><a href="D04/verification.html">D04 加工與驗證</a></div></div><a href="D04/atlas/exploded.png"><img src="D04/atlas/exploded.png" alt="D04 等比例爆炸圖：上罩與上木框、中央機架、下木框與底蓋分層展示"></a></div><div class="at-nav">'''
+a=styles+f'''<section id="d04-atlas"><div class="at-hero"><div><small>ENVY　/　拆件圖冊　·　D04-R1</small><h1>從完整機箱，到每個零件</h1><p>從本頁「完整組立 · D04-R1」直接拆出，保留模型形狀與顏色。分解圖只移動位置，不改變各件比例。</p><p><b>{len(parts)} 個模型物件</b>，包括 49 道旋鈕刻度；不是 {len(parts)} 件都要下單。</p><div class="at-nav"><a href="#video-check">原廠縮時逐幀核對 ↓</a><a href="#photo-check">兩張實照核對 ↓</a><a href="#at-0">看分件 ↓</a><a href="#d04-viewer">旋轉完整模型</a><a href="D04/ENVY-D04.step">組立 STEP</a><a href="D04/verification.html">D04 加工與驗證</a></div></div><a href="D04/atlas/exploded.png"><img src="D04/atlas/exploded.png" alt="D04 等比例爆炸圖：上罩與上木框、中央機架、下木框與底蓋分層展示"></a></div><div class="at-nav">'''
 a+=''.join(f'<a href="#at-{i}">{g}</a>' for i,g in enumerate(groups))+'</div><p>尺寸是模型在組裝方向的外包絡（寬 × 深 × 高，mm），不含公差；各縮圖獨立縮放。請以工程資料核對加工尺寸，未選定的電子件不要依外觀模型下單。</p>'
 a+='<p><b>卡片上的製程是 D04 打樣建議，不是工廠放行。</b>嘉立創的「鋁列印」指 <a href="https://jlc3dp.com/help/article/aluminium6061">SLM 6061</a>，不是 D04 承重骨架指定的 6082-T6。旋鈕適合先試印；精密配合仍須另外加工。</p>'
-a+='''<section id="photo-check"><h2>實照核對｜兩處需要修正</h2><p>以下是照片與現版 D04 的差異；分解圖及尺寸仍是修正前的模型，不是按照片重製的加工圖。</p><div class="at-grid"><article><a href="D04/reference/01-bare-chassis.jpg"><img style="height:230px;object-fit:contain" src="D04/reference/01-bare-chassis.jpg" alt="裸機頂面及後罩"></a><div><h3>01　裸機頂板與後罩</h3><p>後罩不是光面封盒：可見分組狹縫與底部白色圓件。頂板有管座周邊短槽與線束窗口。槽位、白件功能都不能由此視角定案。</p><a href="#d04-viewer" data-study="photoDeck">旋轉看這處差異 →</a></div></article><article><a href="D04/reference/02-front-channel.jpg"><img style="height:230px;object-fit:contain" src="D04/reference/02-front-channel.jpg" alt="中央凹槽、電源標示橫件與旋鈕前臉"></a><div><h3>02　中央槽道與旋鈕前臉</h3><p>凹槽有側緣、槽底開口和帶電源符號的橫件。旋鈕上方黑面可見兩個固定點；不能把整組當成平飾條加圓形外圈，也不能斷定為一體加工。</p><a href="#d04-viewer" data-study="photoChannel">旋轉看這處差異 →</a></div></article></div></section>'''
+a+='''<section id="photo-check"><h2>實照核對｜兩處需要修正</h2><p>分解圖已改用 D04-R1 實體。通風槽、木框三窗、後裝插片與前端飾件是依現有估值重建的試配設計；未量測的孔樣不是原廠加工圖。</p><div class="at-grid"><article><a href="D04/reference/01-bare-chassis.jpg"><img style="height:230px;object-fit:contain" src="D04/reference/01-bare-chassis.jpg" alt="裸機頂面及後罩"></a><div><h3>01　裸機頂板與後罩</h3><p>後罩不是光面封盒：可見分組狹縫與底部白色圓件。頂板有管座周邊短槽與線束窗口。槽位、白件功能都不能由此視角定案。</p><a href="#d04-viewer" data-study="photoDeck">旋轉看這處差異 →</a></div></article><article><a href="D04/reference/02-front-channel.jpg"><img style="height:230px;object-fit:contain" src="D04/reference/02-front-channel.jpg" alt="中央凹槽、電源標示橫件與旋鈕前臉"></a><div><h3>02　中央槽道與旋鈕前臉</h3><p>凹槽有側緣、槽底開口和帶電源符號的橫件。旋鈕上方黑面可見兩個固定點；不能把整組當成平飾條加圓形外圈，也不能斷定為一體加工。</p><a href="#d04-viewer" data-study="photoChannel">旋轉看這處差異 →</a></div></article></div></section>'''
+a+='<p><b>R1 中央件試裝：</b> <a href="#d04-viewer" data-study="insertOpen">① 三窗與木肋外露</a>　→　<a href="#d04-viewer" data-study="insertOnly">② 放入插片</a>　→　<a href="#d04-viewer" data-study="photoChannel">③ 橫件就位</a>。這是零件狀態對照，不是鎖付或電路裝配指示。</p>'
+a+=(root/'reference/timelapse/section.html').read_text()
+a+='<script defer src="D04/reference/timelapse/player.js"></script>'
+film_notes={'M_deck': (1, '頂板不是四個管孔加一列方窗'), 'M_beam_219': (2, '內裝先於木殼；跨機寬的總成另行放入'), 'W01_UPPER': (3, '上木框背面有加工層次'), 'M_side_0': (4, '側件與木框分階段裝配'), 'M_side_1': (4, '側件與木框分階段裝配'), 'W02_LOWER': (4, '側件與木框分階段裝配'), 'T_centre_spine': (5, '中央長插片是後裝件'), 'T_front_bridge': (6, '獨立前端橫件'), 'F_face': (6, '前端橫件及控制件在後段處理'), 'F_dial': (6, '前端橫件及控制件在後段處理'), 'F_dial_bezel': (6, '前端橫件及控制件在後段處理'), 'T_ring_0': (7, '管孔外環可與木框分件')}
 for i,(group,cards) in enumerate(groups.items()):
     a+=f'<h2 id="at-{i}">{i+1:02}　{group}</h2><div class="at-grid">'
     for n,title,note,names,dims in cards:
@@ -140,6 +146,13 @@ for i,(group,cards) in enumerate(groups.items()):
         sz=' × '.join(f'{v:.1f}'.removesuffix('.0') for v in dims)+' mm'
         if n=='F_index_0':sz='整組刻度示意'
         a+=f'<article><a href="D04/atlas/{n}.png"><img loading="lazy" src="D04/atlas/{n}.png" alt="{title}立體圖"></a><div><small>D04 / {n}</small><h3>{title}　{count}</h3><span class="at-route {kind}">{label}</span><p>{sz}</p><p>{reason}</p><p>{note}</p>'
+        if n in film_notes:
+            ix,heading=film_notes[n];a+=f'<p><a href="#film-{ix}">縮時證據 V{ix:02}：{heading}</a></p>'
+        if n=='W01_UPPER':
+            a+='<p id="vr-rebate"><b>VR 前口短止口</b>：僅上框。內銑止於 Y5.5，背後留木，不銑通。<a href="D04/reference/vr-front-marked.jpg">紅圈原位</a> · <a href="D04/reference/vr-section.svg">看 STEP 中心剖面</a></p>'
+            a+='<p><a href="https://www.youtube.com/watch?v=dxZDeJ8MKjk&amp;t=323s">工廠 CNC 5:23｜翻看上木框分窗</a></p>'
+        if n in ['T_front_bridge','T_centre_spine','M_deck','T_hood','F_dial_bezel']:
+            a+=f'<a href="D04/{n}.step">R1 單件 STEP</a>'
         if n in ['W01_UPPER','W02_LOWER']:a+=f'<a href="D04/{n}.step">木框 STEP</a>　<a href="D04/{n}-sections.dxf">剖面 DXF</a>'
         a+='</div></article>'
     a+='</div>'

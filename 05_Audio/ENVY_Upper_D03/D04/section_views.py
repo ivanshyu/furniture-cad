@@ -5,7 +5,7 @@ import ezdxf, cadquery as cq
 from ezdxf.addons import Importer
 from ezdxf import bbox
 P=Path(__file__).resolve().parent
-for name,levels in [('W01_UPPER',[('XY',62),('XY',89),('XY',96),('XZ',328.5),('XZ',318)]),('W02_LOWER',[('XY',4),('XY',12),('XY',34),('XZ',5)])]:
+for name,levels in [('W01_UPPER',[('XY',62),('XY',89),('XY',96),('XZ',1.5),('XZ',4),('XZ',8),('XZ',328.5),('XZ',318)]),('W02_LOWER',[('XY',4),('XY',12),('XY',34),('XZ',5)])]:
     s=cq.importers.importStep(str(P/(name+'.step'))).val()
     doc=ezdxf.new('R2010');doc.units=4
     for i,(orient,pos) in enumerate(levels):
