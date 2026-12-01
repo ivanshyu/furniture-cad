@@ -1,0 +1,19 @@
+{
+  "solids": 48,
+  "joints": 110,
+  "body": [
+    493.5,
+    409.0,
+    352.5
+  ],
+  "est_bare_kg": 28.10596035062225,
+  "est_cg": [
+    -0.00720242636267747,
+    218.2122466979186,
+    131.27768534704816
+  ],
+  "collision_tolerance_mm3": 0.03,
+  "conflicts": [],
+  "lower_grille_solids": 1,
+  "flat_developed_length": 144.88052385084745
+}

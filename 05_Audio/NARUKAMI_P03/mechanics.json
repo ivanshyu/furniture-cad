@@ -1,0 +1,54 @@
+{
+  "beam": {
+    "cross": {
+      "L": 404,
+      "b": 30,
+      "h": 30,
+      "effective_I": 43875.0,
+      "P": 981.0,
+      "stress": 33.87384615384615,
+      "deflection": 0.4387899741147741,
+      "limit": 1.01
+    },
+    "runner": {
+      "L": 310,
+      "b": 28,
+      "h": 30,
+      "effective_I": 34650.00000000001,
+      "P": 981.0,
+      "stress": 32.912337662337656,
+      "deflection": 0.25102187693259115,
+      "limit": 0.775
+    },
+    "plate_strip": {
+      "L": 160,
+      "b": 60,
+      "h": 10,
+      "effective_I": 3750.0,
+      "P": 245.25,
+      "stress": 13.08,
+      "deflection": 0.07972571428571429,
+      "limit": 0.4
+    }
+  },
+  "bare": {
+    "m": 28.10596035062225,
+    "min_lever": 146.7877533020814,
+    "tip_ratio": 2.296297401165493,
+    "slide_mu_necessary": 0.18134373974922507,
+    "push_limit_with_1_5_margin": 76.54324670551642
+  },
+  "full": {
+    "m": 50,
+    "min_lever": 95,
+    "tip_ratio": 2.6438297872340426,
+    "slide_mu_necessary": 0.1019367991845056,
+    "push_limit_with_1_5_margin": 88.12765957446808
+  },
+  "gross_budget_less_bare": 21.89403964937775,
+  "one_foot_proof_N": 981.0,
+  "foot_pad_pressure_MPa": 0.7710172798674042,
+  "single_M6_thread_shear_MPa": 48.805970149253724,
+  "rail_bearing_MPa": 11.678571428571429,
+  "load_case": "2g global screen; static indoor only"
+}

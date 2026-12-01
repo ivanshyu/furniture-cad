@@ -1,0 +1,12 @@
+{
+  "hardware": 110,
+  "installed_solids": 158,
+  "installed_bbox": [
+    493.5,
+    414.0,
+    352.5
+  ],
+  "straight_tool_mm": 40,
+  "tool_conflicts": [],
+  "bare_tray_vertical_path_conflicts_before_cross_hardware": []
+}

@@ -1,0 +1,25 @@
+{
+  "unit": "mm",
+  "nominal_body": [
+    493.5,
+    409.00000000000006,
+    352.5000000000001
+  ],
+  "including_controls": [
+    493.5,
+    424.0000000000116,
+    352.5000000000056
+  ],
+  "step_solids": 874,
+  "checked_files": {
+    "Flow_frames.step": 2,
+    "Lower_guard.step": 793,
+    "Woodwork.step": 5,
+    "Waterscape_top.step": 1,
+    "Rear_shelf.step": 1,
+    "Upper_guard.step": 1
+  },
+  "aperture_count": 6,
+  "groove_depth_checked": 1.15,
+  "section_tests": "9 grooves: void, floor and adjacent land; 6 open throats"
+}

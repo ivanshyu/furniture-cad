@@ -1,0 +1,12 @@
+{
+  "unit": "mm",
+  "bbox": [
+    493.5,
+    409.0,
+    352.5
+  ],
+  "objects": 79,
+  "step_solids": 871,
+  "upper_slots": 300,
+  "lower_bays": 24
+}
