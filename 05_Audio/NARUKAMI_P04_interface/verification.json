@@ -1,0 +1,7 @@
+{
+  "clearance_checks": "body envelopes/front trim/tray vs P03 parts and screw heads",
+  "conflicts": [],
+  "readback": "single valid tray; 16 through holes and underside countersinks probed",
+  "envelope_gap_X": 4,
+  "standard_LL2765_total_kg": 5.2
+}
